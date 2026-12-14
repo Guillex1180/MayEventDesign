@@ -1,42 +1,46 @@
-# May Event Design — sitio web independiente
+# May Event Design — sitio web publicable
 
-Página web bilingüe (EN/ES) de May Event Design, Miami: bodas y eventos de
-lujo, diseño floral, mobiliario y alquileres, catering, portafolio,
-diseñador de eventos y contacto por WhatsApp.
+Port fiel del espacio original de May Event Design (Miami): página bilingüe
+EN (defecto) / ES con memoria de idioma, identidad azul noche `#07182C` y
+dorado champaña `#D4AF70`, Cormorant Garamond + Manrope + Pinyon Script
+(solo logotipo), hero fotográfico a pantalla completa y todas las secciones
+del espacio: manifiesto, celebraciones destacadas (13, mosaico editorial),
+bodas, arte floral, mobiliario y alquileres con selección para cotizar,
+catering, equipo, portafolio editorial con favoritos, transformación,
+diseñador de eventos en 10 pasos, redes oficiales, The May Journal,
+contacto y pie con el logotipo grande.
 
 ## Contenido
 
-- `index.html` — sitio completo y autocontenido (HTML + CSS + JS en un solo
-  archivo, sin dependencias externas bloqueantes). El arte visual es
-  CSS/SVG original identificado como inspiración hasta publicar el
-  portafolio autorizado del estudio.
+- `index.html` — página completa (HTML + CSS + JS, sin build).
+- `assets/*.jpg` — 23 fotografías editoriales de inspiración (máx. 1200 px,
+  JPEG), identificadas en la página como “Inspiration / Inspiración” hasta
+  publicar el portafolio oficial autorizado del estudio.
 
-## Cómo publicar
+## Publicar
 
-Es un sitio estático: sube `index.html` a cualquier hosting estático.
+- **Render Static Site**: Build Command vacío, Publish Directory `.`
+  (raíz del repositorio). Subir `index.html` **y** la carpeta `assets/`.
+- **GitHub Pages**: publicar desde la rama `main`, raíz.
+- **Dominio propio**: conectar el DNS al servicio elegido.
 
-- **Render (Static Site):** New → Static Site → conecta este repositorio,
-  Build Command vacío, Publish Directory `.`
-- **GitHub Pages:** Settings → Pages → Deploy from branch `main`, carpeta `/ (root)`.
-- **Dominio propio:** conecta el dominio en el panel del hosting y apunta
-  el DNS según sus instrucciones.
+## Configurar WhatsApp oficial
 
-## Configuración
+En `index.html`, al inicio del script:
 
-- **WhatsApp oficial:** en `index.html`, busca `WHATSAPP_NUMBER` al inicio
-  del script y pon el número con código de país, solo dígitos
-  (formato: código de país + número, sin espacios ni signos). Si queda vacío, WhatsApp se abre
-  para que el visitante elija el contacto.
-- **Idioma:** EN por defecto; el selector EN/ES recuerda la elección en
-  el navegador del visitante (`localStorage`).
+```js
+var WHATSAPP_NUMBER = ''; // ej. '13055550123' (solo dígitos, con código de país)
+```
 
-## Limitaciones de esta versión estática
+Vacío: los botones abren WhatsApp para elegir contacto, con el mensaje y el
+resumen del diseñador ya escritos. Con número: van directo al estudio.
 
-- No guarda solicitudes en un servidor ni tiene panel administrativo
-  privado: la solicitud de cotización se envía por WhatsApp (o se copia
-  el resumen) y la selección de alquileres/favoritos vive solo en el
-  navegador del visitante.
-- Sin precios ni disponibilidad automáticos: el estudio confirma todo
-  personalmente.
-- Las imágenes son arte de inspiración; sustituir por fotografía oficial
-  autorizada cuando esté disponible.
+## Notas honestas
+
+- Sin precios, disponibilidad, testimonios ni nombres inventados; el equipo
+  se presenta por roles hasta completar perfiles verificados.
+- La versión pública no guarda solicitudes en servidor ni tiene panel
+  privado: la cotización viaja por WhatsApp o copiando el resumen.
+  Favoritos y selección de alquileres viven en el navegador del visitante.
+- Sustituir las fotos de inspiración por fotografía oficial autorizada
+  cuando esté disponible (mismos nombres en `assets/`).

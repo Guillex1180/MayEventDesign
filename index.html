@@ -2,830 +2,801 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>May Event Design — Luxury Weddings & Events in Miami</title>
-<meta name="description" content="May Event Design: luxury wedding designer, floral design, event rentals and unforgettable celebrations in Miami, Florida. Bodas y eventos de lujo en Miami.">
-<meta name="theme-color" content="#07182C">
+<meta name="description" content="Luxury Wedding Designer Miami · Wedding Decorator Miami · Miami Event Designer · Miami Event Rentals · Miami Floral Design · Decoración de bodas en Miami · Organización de eventos en Miami">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#07182C;--gold:#D4AF70;--ivory:#FAF7F2;--beige:#E9DFD3;--rose:#D9B9B0;--sage:#A5AE99;--white:#fff;--ink:#202020;--muted:#6b655c;--serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;--sans:Manrope,Montserrat,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--script:"Pinyon Script","Snell Roundhand","Apple Chancery","Brush Script MT",cursive}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#07182C;--navy2:#0c2440;--deep:#050f1d;--logo:#04101f;--gold:#D4AF70;--gold2:#a9823f;--ivory:#FAF7F2;--beige:#E9DFD3;--rose:#D9B9B0;--sage:#A5AE99;--line:#e4dacb;--muted:#6d675e;--ink:#202020;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Manrope',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--script:'Pinyon Script','Snell Roundhand',cursive}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%;display:block}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12}
-h2{font-size:clamp(2rem,5vw,3.4rem);margin:.35rem 0 1rem}
-h2 em,h1 em{font-style:italic;color:var(--gold)}
-.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700}
-.section{padding:5.5rem 6vw;scroll-margin-top:84px}
-.section.alt{background:var(--white)}
-.section.dark{background:var(--navy);color:var(--ivory)}
-.lead{max-width:720px;color:var(--muted);font-size:1.05rem}
+button{font-family:var(--sans);cursor:pointer;background:none;border:none;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+section{padding:110px 0;scroll-margin-top:84px}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-bottom:22px}
+.eyebrow::before{content:'';width:44px;height:1px;background:var(--gold)}
+.eyebrow.center{justify-content:center}.eyebrow.center::after{content:'';width:44px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08}
+h2{font-size:clamp(38px,5vw,62px);margin-bottom:20px}
+h2 em,h1 em{font-style:italic;color:var(--gold2)}
+.dark h2 em{color:var(--gold)}
+.lead{color:var(--muted);max-width:640px;font-size:17px;font-weight:300}
 .dark .lead{color:#cfd6df}
-.btn{display:inline-block;padding:.95rem 1.9rem;border:1px solid var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:700;transition:.3s;background:transparent;color:inherit}
-.btn.solid{background:var(--gold);color:var(--navy)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(7,24,44,.18)}
-.btn.ghost-light{color:var(--ivory)}
-/* Header */
-header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(7,24,44,.96);color:var(--ivory);backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;gap:1.4rem;padding:.65rem 4vw;max-width:1500px;margin:auto}
-.logo{display:flex;flex-direction:column;line-height:1;flex:0 0 auto}
-.logo .may{font-family:var(--script);font-size:2.35rem;color:var(--gold);font-weight:400}
-.logo .ed{letter-spacing:.52em;font-size:.55rem;color:var(--ivory);text-transform:uppercase;margin-top:.1rem}
-.menu{display:flex;gap:1.25rem;margin-left:auto;align-items:center;flex-wrap:nowrap}
-.menu a{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;opacity:.92}
-.menu a:hover{color:var(--gold)}
-.lang{display:flex;border:1px solid rgba(212,175,112,.6)}
-.lang button{background:transparent;border:0;color:var(--ivory);padding:.35rem .6rem;font-size:.75rem;letter-spacing:.1em}
-.lang button.on{background:var(--gold);color:var(--navy);font-weight:800}
-.inquire{border:1px solid var(--gold);color:var(--gold);padding:.6rem 1.1rem;letter-spacing:.14em;font-size:.75rem;font-weight:800;white-space:nowrap}
-.inquire:hover{background:var(--gold);color:var(--navy)}
-.burger{display:none;margin-left:auto;background:none;border:1px solid rgba(250,247,242,.4);color:var(--ivory);padding:.5rem .8rem;letter-spacing:.15em;font-size:.75rem}
-@media(max-width:1180px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:1.2rem 6vw 1.6rem;gap:1rem}.menu.open{display:flex}.burger{display:block}}
-/* Hero */
-.hero{min-height:100svh;position:relative;display:flex;align-items:center;color:var(--ivory);overflow:hidden;background:linear-gradient(180deg,#0a2440 0%,#274b63 34%,#b98a5e 62%,#e8c39a 78%,#07182C 100%)}
-.hero-art{position:absolute;inset:0}
-.hero-art svg{width:100%;height:100%}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,24,44,.72),rgba(7,24,44,.25) 55%,rgba(7,24,44,.05))}
-.hero-in{position:relative;z-index:2;padding:9rem 6vw 6rem;max-width:900px}
-.hero h1{font-size:clamp(2.9rem,8vw,6rem);margin:1rem 0}
-.hero p{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:560px;color:#f3ead9}
-.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
-.scroll-hint{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);z-index:2;letter-spacing:.3em;font-size:.65rem;text-transform:uppercase;color:#f3ead9;text-align:center}
-.scroll-hint::after{content:"";display:block;width:1px;height:44px;background:var(--gold);margin:.6rem auto 0;animation:drip 2.2s infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-/* Cards / grids */
-.grid{display:grid;gap:1.4rem;margin-top:2.4rem}
-.g3{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.g4{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
-.card{background:var(--white);border:1px solid var(--beige);overflow:hidden;transition:.35s;text-align:left;width:100%}
-.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(7,24,44,.14)}
-.art{height:210px;position:relative;overflow:hidden}
-.art::after{content:attr(data-tag);position:absolute;left:.8rem;bottom:.7rem;background:rgba(7,24,44,.72);color:#f3ead9;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;padding:.3rem .6rem}
-.art .zoom{position:absolute;inset:0;transition:transform .8s}
-.card:hover .zoom{transform:scale(1.07)}
-.card-body{padding:1.2rem 1.3rem 1.4rem}
-.card-body h3{font-size:1.45rem;margin-bottom:.35rem}
-.card-body p{color:var(--muted);font-size:.94rem}
-.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
-.chip{border:1px solid var(--beige);background:var(--white);padding:.5rem 1rem;border-radius:999px;font-size:.85rem}
-.chip.on{background:var(--navy);color:var(--ivory);border-color:var(--navy)}
-.note{font-size:.85rem;color:var(--muted);margin-top:1rem;font-style:italic}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
-@media(max-width:860px){.split{grid-template-columns:1fr}}
-.big-art{height:520px;position:relative;overflow:hidden}
-.big-art::after{content:attr(data-tag);position:absolute;left:1rem;bottom:1rem;background:rgba(7,24,44,.72);color:#f3ead9;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;padding:.35rem .7rem}
-ul.tick{list-style:none;margin-top:1.2rem;display:grid;gap:.55rem}
-ul.tick li{padding-left:1.6rem;position:relative}
-ul.tick li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
-/* Rentals */
-.qty{display:flex;align-items:center;gap:.6rem;margin-top:.9rem}
-.qty button{width:34px;height:34px;border:1px solid var(--gold);background:var(--ivory);font-size:1.05rem}
-.qty b{min-width:1.6rem;text-align:center}
-.add{margin-top:.8rem;width:100%;padding:.7rem;border:1px solid var(--navy);background:var(--navy);color:var(--ivory);letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;font-weight:700}
-.add.in{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.selection-bar{position:sticky;bottom:1rem;z-index:40;background:var(--navy);color:var(--ivory);padding:1rem 1.4rem;display:none;align-items:center;gap:1rem;flex-wrap:wrap;box-shadow:0 18px 40px rgba(7,24,44,.35);margin-top:2rem}
-.selection-bar.show{display:flex}
-/* Before/after */
-.ba{position:relative;height:480px;overflow:hidden;user-select:none;margin-top:2.4rem}
-.ba .layer{position:absolute;inset:0}
-.ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
-.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:var(--gold);z-index:3}
-.ba .handle::after{content:"⇔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--gold);color:var(--navy);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800}
-.ba input{position:absolute;inset:0;width:100%;opacity:0;cursor:ew-resize;z-index:4}
-.ba .tag{position:absolute;top:1rem;z-index:2;background:rgba(7,24,44,.75);color:#f3ead9;padding:.35rem .8rem;letter-spacing:.2em;font-size:.65rem;text-transform:uppercase}
-.ba .tag.l{left:1rem}.ba .tag.r{right:1rem}
-/* Wizard */
-.wiz{background:var(--white);border:1px solid var(--beige);padding:2rem;margin-top:2.4rem}
-.steps{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.6rem}
-.steps span{width:34px;height:34px;border-radius:50%;border:1px solid var(--beige);display:grid;place-items:center;font-size:.8rem;color:var(--muted)}
-.steps span.on{background:var(--gold);color:var(--navy);font-weight:800;border-color:var(--gold)}
-.steps span.done{background:var(--navy);color:var(--ivory)}
-.field{margin-bottom:1.1rem}
-.field label{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:.45rem}
-.field input,.field select,.field textarea{width:100%;padding:.85rem 1rem;border:1px solid var(--beige);background:var(--ivory);font-family:inherit;font-size:1rem}
-.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
-.opts{display:flex;flex-wrap:wrap;gap:.6rem}
-.opt{border:1px solid var(--beige);background:var(--ivory);padding:.65rem 1.1rem;border-radius:999px}
-.opt.on{background:var(--navy);color:var(--ivory)}
-.swatches{display:flex;gap:.7rem;flex-wrap:wrap}
-.sw{width:52px;height:52px;border-radius:50%;border:3px solid transparent;cursor:pointer}
-.sw.on{border-color:var(--gold);transform:scale(1.08)}
-.wiz-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.8rem;flex-wrap:wrap}
-.summary{background:var(--ivory);border:1px solid var(--beige);padding:1.4rem;white-space:pre-wrap;font-size:.95rem}
-/* Modal / lightbox */
-.modal{position:fixed;inset:0;z-index:80;background:rgba(7,24,44,.86);display:none;align-items:center;justify-content:center;padding:1.2rem}
-.modal.open{display:flex}
-.modal-box{background:var(--ivory);max-width:880px;width:100%;max-height:90svh;overflow:auto;position:relative}
-.modal-box .art{height:340px}
-.modal-body{padding:1.8rem}
-.close-x{position:absolute;top:.8rem;right:.8rem;z-index:5;width:42px;height:42px;border-radius:50%;border:0;background:var(--navy);color:var(--ivory);font-size:1.1rem}
-.fav{position:absolute;top:.7rem;right:.7rem;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(250,247,242,.92);font-size:1.05rem;color:var(--navy)}
-.fav.on{background:var(--gold)}
-/* Floating WhatsApp */
-.wa{position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;background:var(--navy);color:var(--ivory);border:1px solid var(--gold);border-radius:999px;padding:.85rem 1.3rem;font-weight:700;letter-spacing:.06em;box-shadow:0 16px 36px rgba(7,24,44,.35)}
-.wa:hover{background:var(--gold);color:var(--navy)}
-footer{background:var(--navy);color:#cfd6df;padding:4rem 6vw 2.4rem}
-.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2.4rem}
-footer a:hover{color:var(--gold)}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;border-radius:2px;transition:.35s;border:1px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#e2c28a}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy2)}
+.btn-outline{border-color:var(--gold2);color:var(--gold2)}.btn-outline:hover{background:var(--gold);color:var(--navy)}
+.chip{display:inline-block;padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:#fff}
+.dark .chip{background:transparent;border-color:rgba(212,175,112,.45);color:#e8dfd3}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.insp{position:absolute;left:12px;bottom:10px;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.6);z-index:3}
+header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(7,24,44,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,175,112,.22)}
+.hbar{max-width:1400px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:14px;flex:0 0 auto}
+.logo-badge{width:56px;height:56px;border-radius:50%;background:var(--logo);border:1px solid rgba(212,175,112,.65);box-shadow:inset 0 0 0 3px var(--logo),inset 0 0 0 4px rgba(212,175,112,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.logo-badge .may{font-family:var(--script);font-size:27px;color:var(--gold);margin-top:4px}
+.logo-badge .ed{font-size:5.5px;letter-spacing:.32em;color:#e8dfd3;margin-top:1px}
+.logo-text{color:#fff;line-height:1.25}
+.logo-text b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;letter-spacing:.24em}
+.logo-text span{font-size:9px;letter-spacing:.4em;color:var(--gold)}
+nav.main{display:flex;gap:24px;margin-left:auto}
+nav.main a{color:#e9e4da;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:6px 0;border-bottom:1px solid transparent;transition:.3s}
+nav.main a:hover{color:var(--gold);border-color:var(--gold)}
+.lang{display:flex;gap:2px;align-items:center;color:#9fb0c3;font-size:11px;letter-spacing:.18em}
+.lang button{color:#9fb0c3;font-size:11px;letter-spacing:.18em;padding:6px 7px;font-weight:600}
+.lang button.on{color:var(--gold)}
+.inquire{border:1px solid var(--gold);color:var(--gold);padding:12px 22px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;border-radius:2px;transition:.3s;white-space:nowrap}
+.inquire:hover{background:var(--gold);color:var(--navy)}
+.burger{display:none;margin-left:auto;color:#fff;font-size:24px;padding:6px}
+.hero{position:relative;height:92svh;min-height:620px;overflow:hidden;background:var(--navy);padding:0}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 14s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,24,44,.42) 0%,rgba(7,24,44,.05) 38%,rgba(7,24,44,.28) 62%,rgba(5,15,29,.88) 100%)}
+.hero-content{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 28px 74px}
+.hero-inner{max-width:1280px;margin:0 auto;color:#fff}
+.hero .kicker{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+.hero h1{font-size:clamp(48px,7.4vw,96px);max-width:900px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{color:var(--gold)}
+.hero p{margin:22px 0 34px;font-size:clamp(16px,2vw,20px);font-weight:300;color:#f2ece1;max-width:620px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+.hero-note{margin-top:26px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.scroll-arrow{position:absolute;z-index:2;right:44px;bottom:74px;color:var(--gold);font-size:26px;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.manifesto{background:var(--ivory)}
+.mani-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.mani-line{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--navy);margin:28px 0 34px;line-height:1.35}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.mani-photos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mani-photos figure{position:relative;overflow:hidden}
+.mani-photos img{width:100%;height:460px;object-fit:cover;transition:transform 1.2s ease}
+.mani-photos figure:hover img{transform:scale(1.06)}
+.mani-photos figure:last-child{margin-top:64px}
+.celebrations{background:#fff}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:16px;margin-top:54px}
+.mcard{position:relative;overflow:hidden;cursor:pointer;background:var(--navy)}
+.mcard.big{grid-column:span 2;grid-row:span 2}
+.mcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s ease}
+.mcard:hover img{transform:scale(1.08)}
+.mcard::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(5,15,29,.82))}
+.mcard .mc-txt{position:absolute;z-index:2;left:22px;right:22px;bottom:18px;color:#fff}
+.mcard h3{font-size:27px}
+.mcard.big h3{font-size:42px}
+.mcard .view{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-top:5px}
+.weddings{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.wed-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:74px;align-items:center}
+.wed-photos{position:relative;padding-bottom:70px}
+.wed-photos .main{width:88%;height:560px;object-fit:cover}
+.wed-photos .over{position:absolute;right:0;bottom:0;width:52%;height:300px;object-fit:cover;border:10px solid var(--navy)}
+.wed-services{display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;margin:36px 0 42px;list-style:none}
+.wed-services li{color:#e8dfd3;font-size:15px;font-weight:300}
+.wed-services li::before{content:'✦';color:var(--gold);margin-right:12px;font-size:11px}
+.flowers{background:var(--ivory)}
+.flow-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.flow-photo{position:relative}
+.flow-photo img.macro{width:100%;height:540px;object-fit:cover}
+.flow-photo img.bq{position:absolute;right:-24px;bottom:-54px;width:46%;height:290px;object-fit:cover;border:10px solid var(--ivory)}
+.flower-svg{width:120px;height:120px;margin:6px 0 10px}
+.flower-svg .petal{transform-origin:60px 60px;animation:bloom 5s ease-in-out infinite alternate}
+@keyframes bloom{from{transform:scale(.72) rotate(-4deg)}to{transform:scale(1) rotate(4deg)}}
+.flow-list{list-style:none;margin-top:34px}
+.flow-list li{display:flex;gap:22px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line)}
+.flow-list .num{font-family:var(--serif);font-style:italic;color:var(--gold2);font-size:19px;min-width:36px}
+.flow-list .ft{font-family:var(--serif);font-size:24px;color:var(--navy)}
+.rentals{background:var(--beige)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0}
+.filters button{padding:10px 20px;border:1px solid #cdbfa6;border-radius:999px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);background:transparent;transition:.3s;font-weight:600}
+.filters button.on{background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.rental-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.rcard{background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.rcard .ph{position:relative;overflow:hidden}
+.rcard img{width:100%;height:210px;object-fit:cover;transition:transform 1s ease}
+.rcard:hover img{transform:scale(1.07)}
+.rcard .body{padding:22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.rcard h3{font-size:25px;color:var(--navy)}
+.rcard .meta{font-size:13px;color:var(--muted)}
+.rcard .row{margin-top:auto;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.qty{display:flex;align-items:center;gap:12px;border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.qty button{font-size:17px;color:var(--gold2);width:20px}
+.addbtn{border:1px solid var(--gold2);color:var(--gold2);padding:10px 16px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;border-radius:2px;transition:.3s}
+.addbtn:hover,.addbtn.added{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.selection{margin-top:44px;background:var(--navy);color:#fff;padding:34px 38px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.selection h3{font-size:30px}.selection h3 em{color:var(--gold)}
+.selection p{color:#cfd6df;font-weight:300;font-size:14px;max-width:560px}
+.catering{background:#fff}
+.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.cat-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cat-photos img{width:100%;height:340px;object-fit:cover}
+.cat-list{list-style:none}
+.cat-list li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.cat-list .cn{font-family:var(--serif);font-size:23px;color:var(--navy)}
+.tag{font-size:9px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.tag.may{background:var(--beige);color:var(--gold2)}
+.tag.partner{background:#eef0ea;color:#6c7560}
+.cat-wide{position:relative;margin-top:60px;overflow:hidden}
+.cat-wide img{width:100%;height:420px;object-fit:cover}
+.team{background:var(--ivory)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.tcard{background:#fff;padding:40px 32px;border-top:2px solid var(--gold)}
+.tcard .role{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin-bottom:14px}
+.tcard h3{font-size:29px;color:var(--navy);margin-bottom:12px}
+.tcard p{color:var(--muted);font-size:14px;font-weight:300}
+.team-note{margin-top:26px;background:var(--beige);padding:44px;display:flex;gap:36px;align-items:center}
+.team-note .may-big{font-family:var(--script);font-size:84px;color:var(--gold2);line-height:1}
+.team-note p{color:#57503f;max-width:720px;font-weight:300}
+.portfolio{background:#fff}
+.masonry{columns:3;column-gap:20px;margin-top:10px}
+.pcard{position:relative;overflow:hidden;margin-bottom:20px;break-inside:avoid;cursor:pointer;background:var(--navy)}
+.pcard img{width:100%;transition:transform 1.1s ease}
+.pcard:hover img{transform:scale(1.06)}
+.pcard::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(5,15,29,.85))}
+.pcard .pc-txt{position:absolute;z-index:2;left:22px;right:56px;bottom:18px;color:#fff}
+.pcard h3{font-size:28px}
+.pcard .pc-cat{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.fav{position:absolute;z-index:3;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(5,15,29,.55);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;transition:.3s}
+.fav.on{color:var(--gold);background:rgba(5,15,29,.85)}
+.transform{background:var(--ivory)}
+.trans-card{display:grid;grid-template-columns:1.15fr .85fr;background:#fff;margin-top:54px;overflow:hidden}
+.trans-card .ph{position:relative;min-height:420px}
+.trans-card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trans-card .body{padding:56px 50px;display:flex;flex-direction:column;justify-content:center}
+.trans-card h3{font-size:38px;color:var(--navy);margin-bottom:16px}
+.trans-card p{color:var(--muted);font-weight:300}
+.designer{background:var(--navy);color:#fff}
+.design-box{margin-top:54px;background:var(--navy2);border:1px solid rgba(212,175,112,.28);padding:48px}
+.progress{height:2px;background:rgba(255,255,255,.16);margin-bottom:14px}
+.progress i{display:block;height:100%;background:var(--gold);transition:width .5s ease}
+.step-meta{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+.design-box h3{font-size:clamp(30px,4vw,44px);margin-bottom:30px}
+.opts{display:flex;flex-wrap:wrap;gap:12px}
+.opts button{padding:14px 24px;border:1px solid rgba(232,223,211,.4);border-radius:999px;color:#f2ece1;font-size:13px;letter-spacing:.08em;transition:.3s}
+.opts button:hover{border-color:var(--gold)}
+.opts button.sel{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:600}
+.swatches{display:flex;gap:14px;flex-wrap:wrap}
+.swatches button{display:flex;flex-direction:column;align-items:center;gap:9px;color:#e8dfd3;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.swatches .dots{display:flex}
+.swatches .dots i{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.35);margin-left:-10px}
+.swatches .dots i:first-child{margin-left:0}
+.swatches button.sel .dots i{border-color:var(--gold)}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:9px;font-weight:600}
+.field input,.field textarea,.field select{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(232,223,211,.32);color:#fff;padding:15px 18px;font-family:var(--sans);font-size:15px;border-radius:2px;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--gold)}
+.field select option{color:#202020}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.design-nav{display:flex;justify-content:space-between;gap:16px;margin-top:42px;flex-wrap:wrap}
+.summary{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,112,.3);padding:30px;margin-bottom:28px}
+.summary dl{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 36px}
+.summary dt{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.summary dd{color:#f2ece1;font-weight:300;margin-top:3px}
+.follow{background:var(--ivory)}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:50px 0 40px}
+.ig-grid a{position:relative;overflow:hidden;aspect-ratio:1}
+.ig-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.ig-grid a:hover img{transform:scale(1.1)}
+.journal{background:#fff}
+.j-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:54px}
+.jcard{cursor:pointer;background:var(--ivory);overflow:hidden}
+.jcard .ph{position:relative;overflow:hidden}
+.jcard img{width:100%;height:250px;object-fit:cover;transition:transform 1s ease}
+.jcard:hover img{transform:scale(1.07)}
+.jcard .body{padding:30px}
+.jcard .cat{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.jcard h3{font-size:29px;color:var(--navy);margin:12px 0}
+.jcard p{color:var(--muted);font-size:14px;font-weight:300}
+.contact{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.contact-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22}
+.contact .wrap{position:relative;z-index:2}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.socials{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+footer{background:var(--deep);color:#aeb9c8;padding:80px 0 40px;text-align:center}
+footer .may-big{font-family:var(--script);font-size:96px;color:var(--gold);line-height:1.05}
+footer .ed{letter-spacing:.5em;font-size:11px;color:#e8dfd3;text-transform:uppercase;margin:6px 0 30px}
+footer nav{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+footer nav a{font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+footer nav a:hover{color:var(--gold)}
+footer small{display:block;color:#6d7a8c;font-size:12px;line-height:1.9}
+.float-pill{position:fixed;right:22px;bottom:22px;z-index:90;background:var(--gold);color:var(--navy);padding:16px 26px;border-radius:999px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;box-shadow:0 14px 36px rgba(5,15,29,.4);transition:.3s}
+.float-pill:hover{background:#e2c28a;transform:translateY(-2px)}
+.modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:22px}
+.modal.open{display:flex}
+.modal-bg{position:absolute;inset:0;background:rgba(5,15,29,.86);backdrop-filter:blur(6px)}
+.modal-box{position:relative;background:var(--ivory);max-width:920px;width:100%;max-height:92vh;overflow:auto}
+.modal-box .mimg{position:relative}
+.modal-box .mimg img{width:100%;height:420px;object-fit:cover}
+.modal-box .mbody{padding:42px 48px 48px}
+.modal-box h3{font-size:42px;color:var(--navy);margin-bottom:14px}
+.modal-box p{color:var(--muted);font-weight:300}
+.mclose{position:absolute;top:16px;right:16px;z-index:5;width:44px;height:44px;border-radius:50%;background:rgba(5,15,29,.65);color:#fff;font-size:20px}
+.mgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.mgallery img{width:100%;height:150px;object-fit:cover;cursor:pointer}
+.palette{display:flex;gap:10px;margin:20px 0}
+.palette i{width:42px;height:42px;border-radius:50%;border:1px solid var(--line)}
+.lightbox{position:fixed;inset:0;z-index:300;background:rgba(3,9,18,.96);display:none;align-items:center;justify-content:center}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:88vh;object-fit:contain}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid rgba(212,175,112,.6);color:var(--gold);font-size:24px;background:rgba(5,15,29,.5)}
+.lb-prev{left:22px}.lb-next{right:22px}
+.lb-close{position:absolute;top:20px;right:24px;color:#fff;font-size:30px}
+.lb-cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#e8dfd3;font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);z-index:400;background:var(--navy);color:#fff;border:1px solid var(--gold);padding:15px 28px;font-size:13px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:.4s;border-radius:2px;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1100px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:24px 28px;gap:18px}nav.main.open{display:flex}.burger{display:block}.inquire{display:none}.mosaic{grid-template-columns:repeat(2,1fr)}.rental-grid{grid-template-columns:repeat(2,1fr)}.ig-grid{grid-template-columns:repeat(3,1fr)}.masonry{columns:2}}
+@media(max-width:820px){section{padding:76px 0}.mani-grid,.wed-grid,.flow-grid,.cat-grid,.contact-grid{grid-template-columns:1fr;gap:48px}.team-grid,.j-grid{grid-template-columns:1fr}.trans-card{grid-template-columns:1fr}.frow,.summary dl{grid-template-columns:1fr}.design-box{padding:32px 24px}.modal-box .mbody{padding:32px 26px}.logo-text{display:none}.scroll-arrow{display:none}.mani-photos img{height:320px}.wed-photos .main{height:420px}.flow-photo img.bq{right:0}.team-note{flex-direction:column;text-align:center}}
+@media(max-width:560px){.mosaic{grid-auto-rows:190px}.rental-grid{grid-template-columns:1fr}.masonry{columns:1}.ig-grid{grid-template-columns:repeat(2,1fr)}.hero-content{padding-bottom:56px}.float-pill{right:14px;bottom:14px;padding:14px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header>
-  <nav class="nav" aria-label="Main">
-    <a class="logo" href="#home" aria-label="May Event Design"><span class="may">May</span><span class="ed">Event Design</span></a>
-    <button class="burger" id="burger" aria-expanded="false">MENU</button>
-    <div class="menu" id="menu">
-      <a href="#home" data-en="Home" data-es="Inicio">Home</a>
-      <a href="#weddings" data-en="Weddings" data-es="Bodas">Weddings</a>
-      <a href="#celebrations" data-en="Celebrations" data-es="Celebraciones">Celebrations</a>
-      <a href="#services" data-en="Services" data-es="Servicios">Services</a>
-      <a href="#portfolio" data-en="Portfolio" data-es="Portafolio">Portfolio</a>
-      <a href="#team" data-en="Our Team" data-es="Equipo">Our Team</a>
-      <a href="#journal" data-en="Journal" data-es="Revista">Journal</a>
-      <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
-      <span class="lang" role="group" aria-label="Language / Idioma">
-        <button id="lang-en" class="on">EN</button><button id="lang-es">ES</button>
-      </span>
-      <a class="inquire" href="#design" data-en="Inquire Now" data-es="Solicitar cotización">Inquire Now</a>
-    </div>
-  </nav>
+  <div class="hbar">
+    <a class="logo" href="#home" aria-label="May Event Design">
+      <span class="logo-badge"><span class="may">May</span><span class="ed">EVENT DESIGN</span></span>
+      <span class="logo-text"><b>MAY</b><span>MIAMI · FLORIDA</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <nav class="main" id="mainNav"></nav>
+    <div class="lang"><button id="langEn">EN</button><span>/</span><button id="langEs">ES</button></div>
+    <a class="inquire" href="#designer" data-t="inquire"></a>
+  </div>
 </header>
 
 <section class="hero" id="home">
-  <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2440"/><stop offset=".45" stop-color="#7a6a72"/><stop offset=".72" stop-color="#e0aa72"/><stop offset="1" stop-color="#f2cf9e"/></linearGradient>
-        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a06b"/><stop offset="1" stop-color="#07182C"/></linearGradient>
-      </defs>
-      <rect width="1600" height="640" fill="url(#sky)"/>
-      <circle cx="1180" cy="520" r="120" fill="#f7ddae" opacity=".9"/>
-      <circle cx="1180" cy="520" r="190" fill="#f7ddae" opacity=".18"/>
-      <rect y="620" width="1600" height="280" fill="url(#sea)"/>
-      <g fill="#f7ddae" opacity=".55"><rect x="1080" y="660" width="200" height="5"/><rect x="1110" y="700" width="150" height="4"/><rect x="1140" y="745" width="100" height="4"/><rect x="200" y="700" width="130" height="4"/><rect x="420" y="760" width="170" height="4"/></g>
-      <g fill="#07182C">
-        <path d="M0 640 L0 520 L90 520 L90 470 L170 470 L170 640 Z"/><path d="M190 640 L190 430 L280 430 L280 640 Z"/><path d="M300 640 L300 500 L390 500 L390 640 Z"/>
-        <path d="M1330 640 L1330 480 L1420 480 L1420 640 Z"/><path d="M1440 640 L1440 420 L1540 420 L1540 640 Z"/>
+  <img class="hero-img" src="assets/hero.jpg" alt="Luxury wedding reception by the water in Miami at sunset">
+  <div class="hero-content"><div class="hero-inner">
+    <div class="kicker" data-t="heroKicker"></div>
+    <h1 id="heroTitle"></h1>
+    <p data-t="heroSub"></p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="#portfolio" data-t="explore"></a>
+      <a class="btn btn-line" href="#designer" data-t="plan"></a>
+    </div>
+    <div class="hero-note" data-t="inspNote"></div>
+  </div></div>
+  <a class="scroll-arrow" href="#manifesto" aria-label="Scroll">↓</a>
+</section>
+
+<section class="manifesto" id="manifesto"><div class="wrap"><div class="mani-grid">
+  <div class="reveal">
+    <div class="eyebrow" data-t="maniEyebrow"></div>
+    <h2 id="maniTitle"></h2>
+    <p class="lead" data-t="maniText"></p>
+    <p class="mani-line" data-t="maniLine"></p>
+    <div class="chips" id="maniChips"></div>
+  </div>
+  <div class="mani-photos reveal">
+    <figure><img src="assets/tablescape.jpg" alt="Elegant tablescape with candles" loading="lazy"><span class="insp" data-t="insp"></span></figure>
+    <figure><img src="assets/bouquet.jpg" alt="Bridal bouquet" loading="lazy"><span class="insp" data-t="insp"></span></figure>
+  </div>
+</div></div></section>
+
+<section class="celebrations" id="celebrations"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="celEyebrow"></div><h2 id="celTitle"></h2><p class="lead" data-t="celText"></p></div>
+  <div class="mosaic" id="mosaic"></div>
+</div></section>
+
+<section class="weddings dark" id="weddings"><div class="wrap"><div class="wed-grid">
+  <div class="wed-photos reveal">
+    <img class="main" src="assets/ceremony.jpg" alt="Beach wedding ceremony arch" loading="lazy">
+    <img class="over" src="assets/beach.jpg" alt="Couple on the beach at sunset" loading="lazy">
+  </div>
+  <div class="reveal">
+    <div class="eyebrow" data-t="wedEyebrow"></div>
+    <h2 id="wedTitle"></h2>
+    <p class="lead" data-t="wedText"></p>
+    <div class="chips" id="wedChips" style="margin-top:28px"></div>
+    <ul class="wed-services" id="wedServices"></ul>
+    <a class="btn btn-gold" href="#designer" data-t="wedBtn"></a>
+  </div>
+</div></div></section>
+
+<section class="flowers" id="services"><div class="wrap"><div class="flow-grid">
+  <div class="reveal">
+    <svg class="flower-svg" viewBox="0 0 120 120" aria-hidden="true">
+      <g fill="none" stroke="#a9823f" stroke-width="1.4">
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27"/>
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27" transform="rotate(60 60 60)"/>
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27" transform="rotate(120 60 60)"/>
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27" transform="rotate(180 60 60)"/>
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27" transform="rotate(240 60 60)"/>
+        <ellipse class="petal" cx="60" cy="34" rx="15" ry="27" transform="rotate(300 60 60)"/>
+        <circle cx="60" cy="60" r="9" fill="#D4AF70" stroke="none"/>
       </g>
-      <g stroke="#07182C" stroke-width="13" fill="none" stroke-linecap="round">
-        <path d="M120 900 Q150 640 210 500"/><path d="M210 500 Q120 430 30 460"/><path d="M210 500 Q190 400 110 370"/><path d="M210 500 Q280 410 370 420"/><path d="M210 500 Q310 470 390 520"/>
-        <path d="M1500 900 Q1470 660 1400 530"/><path d="M1400 530 Q1310 460 1230 490"/><path d="M1400 530 Q1390 430 1310 400"/><path d="M1400 530 Q1480 440 1570 450"/>
-      </g>
-      <g fill="#FAF7F2" opacity=".95">
-        <path d="M620 900 L700 660 Q800 600 900 660 L980 900 L920 900 L860 700 Q800 665 740 700 L680 900 Z"/>
-      </g>
-      <g fill="#D9B9B0"><circle cx="700" cy="665" r="26"/><circle cx="760" cy="630" r="30"/><circle cx="830" cy="628" r="30"/><circle cx="895" cy="665" r="26"/></g>
-      <g fill="#FAF7F2"><circle cx="730" cy="648" r="18"/><circle cx="800" cy="620" r="20"/><circle cx="865" cy="648" r="18"/></g>
-      <g fill="#D4AF70"><circle cx="560" cy="860" r="7"/><circle cx="1040" cy="860" r="7"/><circle cx="500" cy="890" r="6"/><circle cx="1100" cy="890" r="6"/></g>
     </svg>
+    <div class="eyebrow" data-t="flowEyebrow"></div>
+    <h2 id="flowTitle"></h2>
+    <p class="lead" data-t="flowText"></p>
+    <ul class="flow-list" id="flowList"></ul>
   </div>
-  <div class="hero-shade"></div>
-  <div class="hero-in">
-    <p class="eyebrow">Miami, Florida</p>
-    <h1 data-en="A celebration that <em>feels like you.</em>" data-es="Una celebración que <em>refleje quién eres.</em>">A celebration that <em>feels like you.</em></h1>
-    <p data-en="Luxury weddings, floral design and unforgettable celebrations in Miami." data-es="Bodas, diseño floral y celebraciones inolvidables en Miami.">Luxury weddings, floral design and unforgettable celebrations in Miami.</p>
-    <div class="hero-cta">
-      <a class="btn solid" href="#portfolio" data-en="Explore Our Work" data-es="Descubre nuestro trabajo">Explore Our Work</a>
-      <a class="btn ghost-light" href="#design" data-en="Plan Your Event" data-es="Diseñemos tu evento">Plan Your Event</a>
+  <div class="flow-photo reveal">
+    <img class="macro" src="assets/flowers.jpg" alt="Macro floral arrangement" loading="lazy">
+    <img class="bq" src="assets/bouquet.jpg" alt="Bridal bouquet detail" loading="lazy">
+    <span class="insp" data-t="insp"></span>
+  </div>
+</div></div></section>
+
+<section class="rentals" id="rentals"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="rentEyebrow"></div><h2 id="rentTitle"></h2><p class="lead" data-t="rentText"></p></div>
+  <div class="filters" id="rentalFilters"></div>
+  <div class="rental-grid" id="rentalGrid"></div>
+  <div class="selection reveal">
+    <div><h3 id="selTitle"></h3><p id="selText"></p></div>
+    <a class="btn btn-gold" href="#designer" data-t="selBtn"></a>
+  </div>
+</div></section>
+
+<section class="catering" id="catering"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="catEyebrow"></div><h2 id="catTitle"></h2><p class="lead" data-t="catText"></p></div>
+  <div class="cat-grid" style="margin-top:54px">
+    <div class="cat-photos reveal">
+      <img src="assets/catering.jpg" alt="Catering station" loading="lazy">
+      <img src="assets/dessert.jpg" alt="Dessert table" loading="lazy">
     </div>
+    <ul class="cat-list reveal" id="catList"></ul>
   </div>
-  <div class="scroll-hint" data-en="Scroll" data-es="Desliza">Scroll</div>
-</section>
+  <div class="cat-wide reveal"><img src="assets/bar.jpg" alt="Event bar and cocktails" loading="lazy"><span class="insp" data-t="insp"></span></div>
+</div></section>
 
-<section class="section" id="celebrations">
-  <div class="reveal">
-    <p class="eyebrow" data-en="May Event Design · Miami" data-es="May Event Design · Miami">May Event Design · Miami</p>
-    <h2 data-en="Selected <em>Celebrations</em>" data-es="Celebraciones <em>destacadas</em>">Selected <em>Celebrations</em></h2>
-    <p class="lead" data-en="Weddings, social and corporate events, decoration and staffing — designed with a boutique eye and Latin hospitality. Tap any celebration to explore its gallery." data-es="Bodas, eventos sociales y corporativos, decoración y personal de servicio, diseñados con mirada boutique y hospitalidad latina. Toca cualquier celebración para ver su galería.">Weddings, social and corporate events, decoration and staffing — designed with a boutique eye and Latin hospitality. Tap any celebration to explore its gallery.</p>
+<section class="team" id="team"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="teamEyebrow"></div><h2 id="teamTitle"></h2><p class="lead" data-t="teamText"></p></div>
+  <div class="team-grid" id="teamGrid"></div>
+  <div class="team-note reveal"><div class="may-big">May</div><p data-t="teamNote"></p></div>
+</div></section>
+
+<section class="portfolio" id="portfolio"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="portEyebrow"></div><h2 id="portTitle"></h2><p class="lead" data-t="portText"></p></div>
+  <div class="filters" id="portFilters"></div>
+  <div class="masonry" id="masonry"></div>
+</div></section>
+
+<section class="transform" id="transformation"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="transEyebrow"></div><h2 id="transTitle"></h2></div>
+  <div class="trans-card reveal">
+    <div class="ph"><img src="assets/lounge.jpg" alt="Event lounge transformation" loading="lazy"><span class="insp" data-t="insp"></span></div>
+    <div class="body"><h3 data-t="transCardTitle"></h3><p data-t="transText"></p>
+    <p style="margin-top:18px"><a class="btn btn-outline" href="#designer" data-t="transBtn"></a></p></div>
   </div>
-  <div class="grid g4" id="celebration-grid"></div>
-  <p class="note" data-en="Imagery shown is design inspiration until the studio's authorized portfolio is published." data-es="Las imágenes mostradas son inspiración de diseño hasta publicar el portafolio autorizado del estudio.">Imagery shown is design inspiration until the studio's authorized portfolio is published.</p>
-</section>
+</div></section>
 
-<section class="section alt" id="weddings">
-  <div class="split">
+<section class="designer dark" id="designer"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="desEyebrow"></div><h2 id="desTitle"></h2><p class="lead" data-t="desText"></p></div>
+  <div class="design-box reveal" id="designBox"></div>
+</div></section>
+
+<section class="follow" id="follow"><div class="wrap">
+  <div class="reveal" style="text-align:center"><div class="eyebrow center" data-t="folEyebrow"></div><h2 id="folTitle"></h2><p class="lead" style="margin:0 auto" data-t="folText"></p></div>
+  <div class="ig-grid" id="igGrid"></div>
+  <div style="text-align:center;display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+    <a class="btn btn-navy" href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">Instagram · @mayeventdesign</a>
+    <a class="btn btn-outline" href="https://www.facebook.com/MayEventDesign/" target="_blank" rel="noopener">Facebook · May Wedding &amp; Event Design</a>
+  </div>
+</div></section>
+
+<section class="journal" id="journal"><div class="wrap">
+  <div class="reveal"><div class="eyebrow" data-t="jouEyebrow"></div><h2 id="jouTitle"></h2><p class="lead" data-t="jouText"></p></div>
+  <div class="j-grid" id="journalGrid"></div>
+</div></section>
+
+<section class="contact dark" id="contact">
+  <img class="contact-bg" src="assets/hero2.jpg" alt="" loading="lazy">
+  <div class="wrap"><div class="contact-grid">
     <div class="reveal">
-      <p class="eyebrow" data-en="Weddings" data-es="Bodas">Weddings</p>
-      <h2 data-en="Your love story, <em>beautifully designed.</em>" data-es="Tu historia de amor, <em>diseñada para ti.</em>">Your love story, <em>beautifully designed.</em></h2>
-      <p class="lead" data-en="From an intimate beach ceremony to a grand ballroom reception, every detail is composed around who you are." data-es="Desde una ceremonia íntima en la playa hasta una gran recepción, cada detalle se compone alrededor de quién eres.">From an intimate beach ceremony to a grand ballroom reception, every detail is composed around who you are.</p>
-      <div class="chips" id="wedding-types"></div>
-      <ul class="tick" id="wedding-services"></ul>
-      <p style="margin-top:1.8rem"><a class="btn solid" href="#design" data-en="Request a Personalized Proposal" data-es="Solicitar propuesta personalizada">Request a Personalized Proposal</a></p>
+      <div class="eyebrow" data-t="conEyebrow"></div>
+      <h2 id="conTitle"></h2>
+      <p class="lead" data-t="conText"></p>
+      <div class="socials">
+        <a class="btn btn-line" href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn-line" href="https://www.facebook.com/MayEventDesign/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <p style="margin-top:30px;color:#cfd6df;font-weight:300">Miami, Florida · <span data-t="conArea"></span></p>
     </div>
-    <div class="big-art reveal" id="wedding-art" data-tag="Inspiration"></div>
-  </div>
-</section>
-
-<section class="section dark" id="services">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Services" data-es="Servicios">Services</p>
-    <h2 data-en="The Art of <em>Flowers</em>" data-es="El arte de <em>las flores</em>">The Art of <em>Flowers</em></h2>
-    <p class="lead" data-en="Bridal bouquets, floral arches, flower walls, suspended installations and tablescapes composed like still-life paintings." data-es="Ramos de novia, arcos florales, paredes de flores, instalaciones suspendidas y mesas compuestas como naturalezas muertas.">Bridal bouquets, floral arches, flower walls, suspended installations and tablescapes composed like still-life paintings.</p>
-  </div>
-  <div class="grid g4" id="flower-grid"></div>
-</section>
-
-<section class="section" id="rentals">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Rentals" data-es="Alquileres">Rentals</p>
-    <h2 data-en="Furniture &amp; <em>Event Rentals</em>" data-es="Mobiliario y <em>alquileres</em>">Furniture &amp; <em>Event Rentals</em></h2>
-    <p class="lead" data-en="Build your selection and send it with your inquiry. Availability and pricing are confirmed personally by the studio — nothing here is quoted automatically." data-es="Arma tu selección y envíala con tu solicitud. La disponibilidad y los precios los confirma personalmente el estudio; nada se cotiza automáticamente.">Build your selection and send it with your inquiry. Availability and pricing are confirmed personally by the studio — nothing here is quoted automatically.</p>
-  </div>
-  <div class="grid g4" id="rental-grid"></div>
-  <div class="selection-bar" id="selection-bar">
-    <strong id="selection-text"></strong>
-    <a class="btn solid" href="#design" data-en="Continue to Inquiry" data-es="Continuar a la solicitud">Continue to Inquiry</a>
-    <button class="btn ghost-light" id="selection-clear" data-en="Clear" data-es="Limpiar">Clear</button>
-  </div>
-</section>
-
-<section class="section alt" id="catering">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Catering" data-es="Catering">Catering</p>
-    <h2 data-en="Catering &amp; <em>Culinary Experiences</em>" data-es="Catering y <em>experiencias gastronómicas</em>">Catering &amp; <em>Culinary Experiences</em></h2>
-    <p class="lead" data-en="International and Venezuelan flavors, cocktail hour and late-night surprises — customizable options, subject to confirmation. Some experiences are provided by trusted external partners and are marked as such." data-es="Sabores internacionales y venezolanos, cocktail hour y sorpresas de medianoche: opciones personalizables, sujetas a confirmación. Algunas experiencias las prestan proveedores externos de confianza y están marcadas como tales.">International and Venezuelan flavors, cocktail hour and late-night surprises — customizable options, subject to confirmation. Some experiences are provided by trusted external partners and are marked as such.</p>
-  </div>
-  <div class="grid g3" id="catering-grid"></div>
-</section>
-
-<section class="section" id="team">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Our Team" data-es="Nuestro equipo">Our Team</p>
-    <h2 data-en="The People Behind <em>the Magic</em>" data-es="Las personas detrás de <em>cada celebración</em>">The People Behind <em>the Magic</em></h2>
-    <p class="lead" data-en="Designers, planners, florists, coordinators and service staff — one team from the first sketch to the last dance. Profiles are completed with the studio's verified names and photographs." data-es="Diseñadores, planners, floristas, coordinadores y personal de servicio: un solo equipo desde el primer boceto hasta el último baile. Los perfiles se completan con los nombres y fotografías verificados del estudio.">Designers, planners, florists, coordinators and service staff — one team from the first sketch to the last dance. Profiles are completed with the studio's verified names and photographs.</p>
-  </div>
-  <div class="grid g4" id="team-grid"></div>
-</section>
-
-<section class="section alt" id="portfolio">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Portfolio" data-es="Portafolio">Portfolio</p>
-    <h2 data-en="Editorial <em>Portfolio</em>" data-es="Portafolio <em>editorial</em>">Editorial <em>Portfolio</em></h2>
-    <p class="lead" data-en="Filter by celebration, save your favorite looks with the heart, and attach them to your inquiry. Concepts shown are inspiration until the authorized portfolio is published." data-es="Filtra por celebración, guarda tus looks favoritos con el corazón y adjúntalos a tu solicitud. Los conceptos mostrados son inspiración hasta publicar el portafolio autorizado.">Filter by celebration, save your favorite looks with the heart, and attach them to your inquiry. Concepts shown are inspiration until the authorized portfolio is published.</p>
-  </div>
-  <div class="chips" id="portfolio-filters"></div>
-  <div class="grid g3" id="portfolio-grid"></div>
-</section>
-
-<section class="section" id="transformation">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Before / After" data-es="Antes / Después">Before / After</p>
-    <h2 data-en="The <em>Transformation</em>" data-es="La <em>transformación</em>">The <em>Transformation</em></h2>
-    <p class="lead" data-en="Drag the line to see an empty space become a celebration. Demonstration concept — real transformations use photographs of the same space and event." data-es="Desliza la línea para ver un espacio vacío convertirse en celebración. Concepto demostrativo: las transformaciones reales usan fotografías del mismo espacio y evento.">Drag the line to see an empty space become a celebration. Demonstration concept — real transformations use photographs of the same space and event.</p>
-  </div>
-  <div class="ba" id="ba">
-    <div class="layer" id="ba-before"></div>
-    <div class="layer after" id="ba-after"></div>
-    <span class="tag l" data-en="Before · Demo" data-es="Antes · Demo">Before · Demo</span>
-    <span class="tag r" data-en="After · Demo" data-es="Después · Demo">After · Demo</span>
-    <div class="handle"></div>
-    <input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Before after slider">
-  </div>
-</section>
-
-<section class="section alt" id="design">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Inquire" data-es="Cotizar">Inquire</p>
-    <h2 data-en="Design Your <em>Dream Event</em>" data-es="Diseña tu <em>evento soñado</em>">Design Your <em>Dream Event</em></h2>
-    <p class="lead" data-en="Tell us about your celebration in a few steps. You will receive a personal proposal after the studio reviews your details — no automatic quote is generated." data-es="Cuéntanos tu celebración en pocos pasos. Recibirás una propuesta personalizada después de que el estudio revise tus datos; no se genera una cotización automática.">Tell us about your celebration in a few steps. You will receive a personal proposal after the studio reviews your details — no automatic quote is generated.</p>
-  </div>
-  <div class="wiz" id="wizard">
-    <div class="steps" id="wiz-steps"></div>
-    <div id="wiz-body"></div>
-    <div class="wiz-nav">
-      <button class="btn" id="wiz-back" data-en="Back" data-es="Atrás">Back</button>
-      <button class="btn solid" id="wiz-next" data-en="Continue" data-es="Continuar">Continue</button>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" id="social">
-  <div class="reveal">
-    <p class="eyebrow">Instagram · Facebook</p>
-    <h2 data-en="Follow <em>Our Story</em>" data-es="Sigue <em>nuestra historia</em>">Follow <em>Our Story</em></h2>
-    <p class="lead" data-en="Real celebrations, behind the scenes and new designs, every week from Miami." data-es="Celebraciones reales, detrás de cámaras y diseños nuevos, cada semana desde Miami.">Real celebrations, behind the scenes and new designs, every week from Miami.</p>
-    <p style="margin-top:1.8rem;display:flex;gap:1rem;flex-wrap:wrap">
-      <a class="btn solid" href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">@mayeventdesign</a>
-      <a class="btn ghost-light" href="https://www.facebook.com/MayEventDesign/" target="_blank" rel="noopener">May Wedding &amp; Event Design</a>
-    </p>
-  </div>
-</section>
-
-<section class="section" id="journal">
-  <div class="reveal">
-    <p class="eyebrow" data-en="Journal" data-es="Revista">Journal</p>
-    <h2>The May <em>Journal</em></h2>
-    <p class="lead" data-en="Ideas, traditions and planning guidance for Miami celebrations, in English and Spanish." data-es="Ideas, tradiciones y guía de planificación para celebraciones en Miami, en inglés y español.">Ideas, traditions and planning guidance for Miami celebrations, in English and Spanish.</p>
-  </div>
-  <div class="grid g3" id="journal-grid"></div>
-</section>
-
-<section class="section alt" id="contact">
-  <div class="split">
-    <div class="reveal">
-      <p class="eyebrow" data-en="Contact" data-es="Contacto">Contact</p>
-      <h2 data-en="Let's plan <em>your date</em>" data-es="Planifiquemos <em>tu fecha</em>">Let's plan <em>your date</em></h2>
-      <p class="lead" data-en="May Event Design · May Wedding &amp; Event Design — Miami, Florida. Wedding &amp; event design, decoration and staffing for social and corporate celebrations." data-es="May Event Design · May Wedding &amp; Event Design — Miami, Florida. Diseño de bodas y eventos, decoración y personal para celebraciones sociales y corporativas.">May Event Design · May Wedding &amp; Event Design — Miami, Florida. Wedding &amp; event design, decoration and staffing for social and corporate celebrations.</p>
-      <ul class="tick">
-        <li><a href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">Instagram · @mayeventdesign</a></li>
-        <li><a href="https://www.facebook.com/MayEventDesign/" target="_blank" rel="noopener">Facebook · May Wedding &amp; Event Design</a></li>
-        <li data-en="Miami, Florida, United States" data-es="Miami, Florida, Estados Unidos">Miami, Florida, United States</li>
-      </ul>
-      <p style="margin-top:1.8rem"><a class="btn solid" href="#design" data-en="Start Your Inquiry" data-es="Comenzar mi solicitud">Start Your Inquiry</a></p>
-    </div>
-    <div class="big-art reveal" id="contact-art" data-tag="Inspiration"></div>
-  </div>
+    <form class="reveal" id="quickForm">
+      <div class="frow">
+        <div class="field"><label data-t="fName"></label><input name="name" required autocomplete="name"></div>
+        <div class="field"><label data-t="fPhone"></label><input name="phone" autocomplete="tel"></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label data-t="fType"></label><select name="type" id="quickType"></select></div>
+        <div class="field"><label data-t="fDate"></label><input name="date" type="date"></div>
+      </div>
+      <div class="field"><label data-t="fMsg"></label><textarea name="msg" rows="4"></textarea></div>
+      <button class="btn btn-gold" type="submit" data-t="fSend"></button>
+      <p style="margin-top:16px;font-size:12px;color:#9fb0c3" data-t="fNote"></p>
+    </form>
+  </div></div>
 </section>
 
 <footer>
-  <div class="foot">
-    <div>
-      <a class="logo" href="#home"><span class="may">May</span><span class="ed">Event Design</span></a>
-      <p style="margin-top:1rem" data-en="Luxury weddings, floral design and unforgettable celebrations in Miami." data-es="Bodas, diseño floral y celebraciones inolvidables en Miami.">Luxury weddings, floral design and unforgettable celebrations in Miami.</p>
-    </div>
-    <div>
-      <p class="eyebrow" data-en="Explore" data-es="Explorar">Explore</p>
-      <p style="margin-top:.8rem;display:grid;gap:.45rem">
-        <a href="#weddings" data-en="Weddings" data-es="Bodas">Weddings</a>
-        <a href="#celebrations" data-en="Celebrations" data-es="Celebraciones">Celebrations</a>
-        <a href="#portfolio" data-en="Portfolio" data-es="Portafolio">Portfolio</a>
-        <a href="#journal" data-en="Journal" data-es="Revista">Journal</a>
-      </p>
-    </div>
-    <div>
-      <p class="eyebrow" data-en="Services" data-es="Servicios">Services</p>
-      <p style="margin-top:.8rem;display:grid;gap:.45rem">
-        <a href="#services" data-en="Floral Design" data-es="Diseño floral">Floral Design</a>
-        <a href="#rentals" data-en="Furniture & Rentals" data-es="Mobiliario y alquileres">Furniture &amp; Rentals</a>
-        <a href="#catering" data-en="Catering" data-es="Catering">Catering</a>
-        <a href="#design" data-en="Inquire Now" data-es="Solicitar cotización">Inquire Now</a>
-      </p>
-    </div>
-    <div>
-      <p class="eyebrow" data-en="Follow" data-es="Síguenos">Follow</p>
-      <p style="margin-top:.8rem;display:grid;gap:.45rem">
-        <a href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.facebook.com/MayEventDesign/" target="_blank" rel="noopener">Facebook</a>
-        <span>Miami, Florida</span>
-      </p>
-    </div>
+  <div class="wrap">
+    <div class="may-big">May</div>
+    <div class="ed">Event Design · Miami, Florida</div>
+    <nav id="footNav"></nav>
+    <small id="footSmall"></small>
   </div>
-  <p style="margin-top:2.6rem;font-size:.82rem;opacity:.75">© <span id="year"></span> May Event Design · <span data-en="Imagery is design inspiration until the authorized portfolio is published." data-es="Las imágenes son inspiración de diseño hasta publicar el portafolio autorizado.">Imagery is design inspiration until the authorized portfolio is published.</span></p>
 </footer>
 
-<button class="wa" id="wa-float" aria-label="WhatsApp">WhatsApp</button>
+<a class="float-pill" href="#designer" id="floatPill"></a>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-bg" id="modalBg"></div>
   <div class="modal-box">
-    <button class="close-x" id="modal-close" aria-label="Close">✕</button>
-    <div id="modal-content"></div>
+    <button class="mclose" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
   </div>
 </div>
 
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<div class="toast" id="toast"></div>
 <script>
-"use strict";
-/* Configurable: official WhatsApp number with country code, digits only.
-   Leave empty to let the visitor choose the contact in WhatsApp. */
-var WHATSAPP_NUMBER = "";
+'use strict';
+/* Official WhatsApp number: set digits only, e.g. '13055550123'. Empty = opens WhatsApp to choose contact. */
+var WHATSAPP_NUMBER = '';
+var lang = localStorage.getItem('may-lang') || 'en';
+if (lang !== 'es') lang = 'en';
 
-var lang = localStorage.getItem("may-lang") || "en";
-if (lang !== "en" && lang !== "es") lang = "en";
-function t(en, es) { return lang === "es" ? es : en; }
-function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+var T = {
+en:{inquire:'Inquire Now',heroKicker:'Miami, Florida',heroTitle:'A celebration that <em>feels like you.</em>',heroSub:'Luxury weddings, floral design and unforgettable celebrations in Miami.',explore:'Explore Our Work',plan:'Plan Your Event',inspNote:'Inspiration imagery · Official portfolio coming soon',insp:'Inspiration',
+nav:[['Home','#home'],['Weddings','#weddings'],['Celebrations','#celebrations'],['Services','#services'],['Portfolio','#portfolio'],['Our Team','#team'],['Journal','#journal'],['Contact','#contact']],
+maniEyebrow:'The Studio',maniTitle:'Quiet luxury, <em>Latin warmth.</em>',maniText:'May Event Design is a boutique studio in Miami devoted to weddings and celebrations with soul: European elegance, editorial photography and the warmth of Latin hospitality, composed down to the last candle.',maniLine:'“Escríbeme y let’s plan tu fecha.” — the studio’s invitation, in both of Miami’s languages.',maniChips:['Wedding Design','Floral Design','Decoration','Staffing','Rentals','Miami · Florida'],
+celEyebrow:'Selected Celebrations',celTitle:'Every milestone, <em>beautifully staged.</em>',celText:'Thirteen kinds of celebration, one signature: a scene that feels personal, luminous and unmistakably yours.',viewGallery:'View Gallery',
+wedEyebrow:'Weddings',wedTitle:'Your love story, <em>beautifully designed.</em>',wedText:'From a barefoot ceremony on the sand to a black-tie ballroom, we design the concept, the flowers, the light and the flow of the day — so you can simply live it.',wedBtn:'Request a Personalized Proposal',
+wedChips:['Beach Weddings','Garden Weddings','Luxury Weddings','Intimate Weddings','Destination Weddings','Traditional Weddings','Modern Weddings','Romantic Weddings'],
+wedServices:['Creative concept','Ceremony design','Reception decoration','Floral arches','Centerpieces','Tablescaping','Furniture','Lighting','Vendor coordination','Service staff','Setup & teardown'],
+flowEyebrow:'Floral Design',flowTitle:'The Art <em>of Flowers</em>',flowText:'Flowers are our first language. Sculptural, romantic, abundant — arranged to move with the light of Miami.',
+flowList:['Bridal bouquets','Centerpieces','Floral arches','Flower walls','Floral installations','Suspended decor','Ceremony flowers','Custom arrangements','Staircase decor','Entrance decor'],
+rentEyebrow:'Furniture & Event Rentals',rentTitle:'Pieces that <em>set the scene.</em>',rentText:'Select the pieces you love and add them to your quote request. No prices online — the studio confirms availability and a personalized proposal.',addQuote:'Add to quote',added:'Added ✓',qty:'Qty',
+selTitle:'Your <em>selection</em>',selEmpty:'Nothing selected yet. Add pieces above and they will travel with your event request.',selBtn:'Continue to Design Your Event',
+catEyebrow:'Catering & Culinary Experiences',catTitle:'Flavors that <em>feel like home.</em>',catText:'Customizable culinary experiences, subject to confirmation. May studio services and partner providers are clearly identified.',mayStudio:'May studio',partner:'Partner provider',
+teamEyebrow:'Our Team',teamTitle:'The People Behind <em>the Magic</em>',teamText:'Designers, planners, florists and the hands that build the scene. Profiles are completed with verified names and photographs.',teamNote:'May Event Design works with a trusted circle of designers, coordinators, decorators, servers and bartenders in Miami. Each celebration is staffed to measure — tell us about yours and we will assemble the right team.',
+portEyebrow:'Portfolio',portTitle:'A magazine of <em>moments.</em>',portText:'Editorial inspiration while the official portfolio is published. Tap a story to see its palette and services; save favorites with ♥ and they will join your request.',
+transEyebrow:'The Transformation',transCardTitle:'Before & after, <em>same space.</em>',transText:'The interactive before-and-after of a real May transformation is being prepared with photographs of the same space and event. Until then, imagine this lounge at golden hour — then let us build yours.',transBtn:'Design My Transformation',
+desEyebrow:'Design Your Dream Event',desTitle:'Tell us your <em>celebration.</em>',desText:'Ten gentle steps. At the end you will see a visual summary of your preferences and can send it to May Event Design by WhatsApp. No automatic quote — the studio reviews every request personally.',
+folEyebrow:'Follow Our Story',folTitle:'@mayeventdesign <em>on Instagram</em>',folText:'Real celebrations, behind the scenes and floral details from Miami. Follow along — and imagine yours here.',
+jouEyebrow:'The May Journal',jouTitle:'Notes on <em>celebrating well.</em>',jouText:'Trends, traditions and practical guidance for weddings and parties in Miami, in English and Spanish.',readMore:'Read article',
+conEyebrow:'Contact',conTitle:'Let’s plan <em>tu fecha.</em>',conText:'Tell us about your celebration and the studio will reply with next steps for a personalized consultation.',conArea:'Serving Miami & South Florida',
+fName:'Your name',fPhone:'Phone / WhatsApp',fType:'Event type',fDate:'Tentative date',fMsg:'Tell us about your celebration',fSend:'Send via WhatsApp',fNote:'Opens WhatsApp with your message ready. The studio confirms everything personally.',
+footSmall:'May Event Design · May Wedding & Event Design · Miami, Florida<br>Imagery shown as inspiration until the official authorized portfolio is published. No prices or availability are quoted online.',
+floatPill:'✦ Plan Your Event',similar:'Request a Similar Event',palette:'Color palette',servicesDone:'Services',concept:'Creative concept',story:'The celebration',close:'Close',back:'← Back',next:'Continue →',step:'Step',of:'of',sendWa:'Send to May via WhatsApp',copySummary:'Copy summary',copied:'Summary copied ✓',favAdded:'Saved to favorites ♥',favRemoved:'Removed from favorites',selAdded:'added to your selection',needContact:'Please add your name so the studio can reply.',waHello:'Hello May Event Design! I would love to receive more information about planning my upcoming event.'},
+es:{inquire:'Solicitar Cotización',heroKicker:'Miami, Florida',heroTitle:'Una celebración que <em>refleje quién eres.</em>',heroSub:'Bodas, diseño floral y celebraciones inolvidables en Miami.',explore:'Descubre nuestro trabajo',plan:'Diseñemos tu evento',inspNote:'Imágenes de inspiración · Portafolio oficial muy pronto',insp:'Inspiración',
+nav:[['Inicio','#home'],['Bodas','#weddings'],['Celebraciones','#celebrations'],['Servicios','#services'],['Portafolio','#portfolio'],['Equipo','#team'],['Revista','#journal'],['Contacto','#contact']],
+maniEyebrow:'El Estudio',maniTitle:'Lujo sereno, <em>calidez latina.</em>',maniText:'May Event Design es un estudio boutique en Miami dedicado a bodas y celebraciones con alma: elegancia europea, fotografía editorial y la hospitalidad latina, compuestos hasta la última vela.',maniLine:'“Escríbeme y let’s plan tu fecha.” — la invitación del estudio, en los dos idiomas de Miami.',maniChips:['Diseño de bodas','Diseño floral','Decoración','Personal','Alquileres','Miami · Florida'],
+celEyebrow:'Celebraciones destacadas',celTitle:'Cada momento, <em>hermosamente escenificado.</em>',celText:'Trece tipos de celebración, una firma: una escena personal, luminosa e inconfundiblemente tuya.',viewGallery:'Ver galería',
+wedEyebrow:'Bodas',wedTitle:'Tu historia de amor, <em>diseñada para ti.</em>',wedText:'De una ceremonia descalza en la arena a un salón de gala, diseñamos el concepto, las flores, la luz y el ritmo del día — para que tú solo lo vivas.',wedBtn:'Solicitar propuesta personalizada',
+wedChips:['Bodas en la playa','Bodas en jardín','Bodas de lujo','Bodas íntimas','Bodas destino','Bodas tradicionales','Bodas modernas','Bodas románticas'],
+wedServices:['Concepto creativo','Diseño de la ceremonia','Decoración de recepción','Arcos florales','Centros de mesa','Diseño de mesas','Mobiliario','Iluminación','Coordinación de proveedores','Personal de servicio','Montaje y desmontaje'],
+flowEyebrow:'Diseño floral',flowTitle:'El arte <em>de las flores</em>',flowText:'Las flores son nuestro primer idioma. Escultóricas, románticas, abundantes — arregladas para moverse con la luz de Miami.',
+flowList:['Ramos de novia','Centros de mesa','Arcos florales','Paredes de flores','Instalaciones florales','Decoración suspendida','Flores para ceremonias','Arreglos personalizados','Decoración de escaleras','Decoración de entradas'],
+rentEyebrow:'Mobiliario y alquileres',rentTitle:'Piezas que <em>crean la escena.</em>',rentText:'Selecciona las piezas que te encanten y agrégalas a tu solicitud. Sin precios en línea: el estudio confirma disponibilidad y una propuesta personalizada.',addQuote:'Agregar',added:'Agregado ✓',qty:'Cant.',
+selTitle:'Tu <em>selección</em>',selEmpty:'Aún no seleccionas nada. Agrega piezas arriba y viajarán con tu solicitud de evento.',selBtn:'Continuar a Diseña tu evento',
+catEyebrow:'Catering y experiencias gastronómicas',catTitle:'Sabores que <em>saben a casa.</em>',catText:'Experiencias culinarias personalizables, sujetas a confirmación. Los servicios del estudio y los proveedores externos están claramente identificados.',mayStudio:'Estudio May',partner:'Proveedor externo',
+teamEyebrow:'Nuestro equipo',teamTitle:'Las personas detrás de <em>cada celebración</em>',teamText:'Diseñadores, planificadores, floristas y las manos que construyen la escena. Los perfiles se completan con nombres y fotografías verificados.',teamNote:'May Event Design trabaja con un círculo de confianza de diseñadores, coordinadores, decoradores, meseros y bartenders en Miami. Cada celebración se dota a la medida: cuéntanos la tuya y reuniremos al equipo ideal.',
+portEyebrow:'Portafolio',portTitle:'Una revista de <em>momentos.</em>',portText:'Inspiración editorial mientras se publica el portafolio oficial. Toca una historia para ver su paleta y servicios; guarda favoritos con ♥ y se unirán a tu solicitud.',
+transEyebrow:'La transformación',transCardTitle:'Antes y después, <em>el mismo espacio.</em>',transText:'El antes y después interactivo de una transformación real de May se está preparando con fotografías del mismo espacio y evento. Mientras tanto, imagina esta sala a la hora dorada — y luego construyamos la tuya.',transBtn:'Diseñar mi transformación',
+desEyebrow:'Diseña tu evento soñado',desTitle:'Cuéntanos tu <em>celebración.</em>',desText:'Diez pasos amables. Al final verás un resumen visual de tus preferencias y podrás enviarlo a May Event Design por WhatsApp. Sin cotización automática: el estudio revisa cada solicitud personalmente.',
+folEyebrow:'Sigue nuestra historia',folTitle:'@mayeventdesign <em>en Instagram</em>',folText:'Celebraciones reales, detrás de cámaras y detalles florales desde Miami. Síguenos — e imagina la tuya aquí.',
+jouEyebrow:'The May Journal',jouTitle:'Notas para <em>celebrar bien.</em>',jouText:'Tendencias, tradiciones y guía práctica para bodas y fiestas en Miami, en inglés y español.',readMore:'Leer artículo',
+conEyebrow:'Contacto',conTitle:'Let’s plan <em>tu fecha.</em>',conText:'Cuéntanos tu celebración y el estudio te responderá con los próximos pasos para una consulta personalizada.',conArea:'Servimos Miami y el sur de Florida',
+fName:'Tu nombre',fPhone:'Teléfono / WhatsApp',fType:'Tipo de evento',fDate:'Fecha tentativa',fMsg:'Cuéntanos tu celebración',fSend:'Enviar por WhatsApp',fNote:'Abre WhatsApp con tu mensaje listo. El estudio confirma todo personalmente.',
+footSmall:'May Event Design · May Wedding & Event Design · Miami, Florida<br>Imágenes de inspiración hasta publicar el portafolio oficial autorizado. No se cotizan precios ni disponibilidad en línea.',
+floatPill:'✦ Diseñemos tu evento',similar:'Solicitar un evento similar',palette:'Paleta de colores',servicesDone:'Servicios',concept:'Concepto creativo',story:'La celebración',close:'Cerrar',back:'← Atrás',next:'Continuar →',step:'Paso',of:'de',sendWa:'Enviar a May por WhatsApp',copySummary:'Copiar resumen',copied:'Resumen copiado ✓',favAdded:'Guardado en favoritos ♥',favRemoved:'Eliminado de favoritos',selAdded:'agregado a tu selección',needContact:'Agrega tu nombre para que el estudio pueda responderte.',waHello:'¡Hola, May Event Design! Me encantaría recibir información para organizar mi próximo evento.'}
+};
 
-/* Original CSS/SVG inspiration art (no copied photography) */
-var PALETTES = [
-  ["#07182C","#D4AF70","#FAF7F2"], ["#D9B9B0","#FAF7F2","#B98A7E"], ["#A5AE99","#FAF7F2","#5F6B55"],
-  ["#E9DFD3","#D4AF70","#8A6D3B"], ["#274b63","#e0aa72","#FAF7F2"], ["#3d2c4e","#c9a7d8","#FAF7F2"],
-  ["#7a2e35","#e8b4a0","#FAF7F2"], ["#14532d","#D4AF70","#FAF7F2"], ["#f2cf9e","#D9B9B0","#07182C"]
-];
-function artSVG(i, label) {
-  var p = PALETTES[i % PALETTES.length];
-  var uid = "g" + i + "-" + Math.floor(Math.random() * 1e6);
-  return '<svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" role="img" aria-label="' + esc(label) + '">' +
-    '<defs><linearGradient id="' + uid + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + p[0] + '"/><stop offset="1" stop-color="' + p[1] + '"/></linearGradient></defs>' +
-    '<rect width="600" height="420" fill="url(' + "#" + uid + ')"/>' +
-    '<circle cx="470" cy="95" r="52" fill="' + p[2] + '" opacity=".85"/><circle cx="470" cy="95" r="86" fill="' + p[2] + '" opacity=".18"/>' +
-    '<path d="M170 420 L225 190 Q300 130 375 190 L430 420 L385 420 L345 225 Q300 190 255 225 L215 420 Z" fill="' + p[2] + '" opacity=".95"/>' +
-    '<g fill="' + p[1] + '"><circle cx="228" cy="196" r="24"/><circle cx="272" cy="162" r="28"/><circle cx="328" cy="162" r="28"/><circle cx="372" cy="196" r="24"/></g>' +
-    '<g fill="' + p[2] + '"><circle cx="250" cy="180" r="16"/><circle cx="300" cy="150" r="18"/><circle cx="350" cy="180" r="16"/></g>' +
-    '<g fill="' + p[2] + '" opacity=".9"><rect x="90" y="330" width="420" height="8"/><rect x="120" y="300" width="6" height="32"/><rect x="474" y="300" width="6" height="32"/></g>' +
-    '<g fill="#F7DDAE"><circle cx="123" cy="292" r="8"/><circle cx="477" cy="292" r="8"/><circle cx="180" cy="360" r="6"/><circle cx="420" cy="360" r="6"/></g>' +
-    '<path d="M40 420 Q70 300 120 250 M120 250 Q70 210 20 225 M120 250 Q115 185 70 165 M120 250 Q165 195 220 200" stroke="' + p[0] + '" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/>' +
-    '<path d="M560 420 Q535 305 490 255 M490 255 Q540 215 585 230 M490 255 Q498 190 545 170" stroke="' + p[0] + '" stroke-width="9" fill="none" stroke-linecap="round" opacity=".8"/>' +
-    '</svg>';
-}
-function artDiv(i, label) {
-  return '<div class="art" data-tag="' + esc(t("Inspiration","Inspiración")) + '"><div class="zoom">' + artSVG(i, label) + '</div></div>';
-}
+var CELEBRATIONS=[
+{img:'ceremony',en:'Weddings',es:'Bodas',den:'Ceremony arches, candlelit receptions and a design that follows your story from vows to last dance.',des:'Arcos de ceremonia, recepciones a la luz de las velas y un diseño que sigue tu historia de los votos al último baile.'},
+{img:'baptism',en:'Baptisms',es:'Bautizos',den:'Soft whites, gold details and a tender scene for a first blessing.',des:'Blancos suaves, detalles dorados y una escena tierna para una primera bendición.'},
+{img:'birthday',en:'Birthdays',es:'Cumpleaños',den:'Milestone birthdays staged like a premiere — bold, joyful, photogenic.',des:'Cumpleaños de hito escenificados como un estreno: audaces, alegres, fotogénicos.'},
+{img:'quince',en:'Quinceañeras',es:'Quince años',den:'A fairytale entrance, a dream dress moment and a ballroom in bloom.',des:'Una entrada de cuento, el momento del vestido soñado y un salón en flor.'},
+{img:'sweetsixteen',en:'Sweet Sixteen',es:'Sweet Sixteen',den:'Glamour with a youthful sparkle — backdrops, balloons and light.',des:'Glamour con chispa juvenil: fondos, globos y luz.'},
+{img:'babyshower',en:'Baby Showers',es:'Baby Showers',den:'Pastel gardens and sweet details to welcome the littlest guest.',des:'Jardines pastel y detalles dulces para recibir al invitado más pequeño.'},
+{img:'bridalshower',en:'Bridal Showers',es:'Bridal Showers',den:'An elegant brunch for the bride and her favorite people.',des:'Un brunch elegante para la novia y su gente favorita.'},
+{img:'gender',en:'Gender Reveals',es:'Revelaciones de género',den:'The big reveal, designed for gasps, tears and perfect photos.',des:'La gran revelación, diseñada para suspiros, lágrimas y fotos perfectas.'},
+{img:'proposal',en:'Marriage Proposals',es:'Pedidas de mano',den:'A heart of roses by the sea and the question of a lifetime.',des:'Un corazón de rosas junto al mar y la pregunta de una vida.'},
+{img:'anniversary',en:'Anniversaries',es:'Aniversarios',den:'Years of love, restaged with the elegance they deserve.',des:'Años de amor, reescenificados con la elegancia que merecen.'},
+{img:'communion',en:'First Communions',es:'Primeras comuniones',den:'Serene whites and garden light for a sacred family day.',des:'Blancos serenos y luz de jardín para un día familiar sagrado.'},
+{img:'corporate',en:'Corporate Events',es:'Eventos corporativos',den:'Galas and brand moments with editorial polish.',des:'Galas y momentos de marca con acabado editorial.'},
+{img:'christmas',en:'Christmas Events',es:'Eventos navideños',den:'Golden warmth, evergreen and candlelight for the season.',des:'Calidez dorada, verde perenne y velas para la temporada.'}];
 
-/* ---------- Data (bilingual, no invented facts/prices) ---------- */
-var CELEBRATIONS = [
-  ["Weddings","Bodas","Ceremonies and receptions composed around your story.","Ceremonias y recepciones compuestas alrededor de tu historia."],
-  ["Baptisms","Bautizos","Soft, luminous celebrations for a first blessing.","Celebraciones suaves y luminosas para una primera bendición."],
-  ["Birthdays","Cumpleaños","Milestone parties with editorial styling.","Fiestas de aniversario con estilismo editorial."],
-  ["Quinceañeras","Quince años","A debut designed like a couture editorial.","Un debut diseñado como editorial de alta costura."],
-  ["Sweet Sixteen","Sweet Sixteen","Glamorous, youthful and unforgettable.","Glamoroso, juvenil e inolvidable."],
-  ["Baby Showers","Baby Showers","Tender palettes and delicate details.","Paletas tiernas y detalles delicados."],
-  ["Bridal Showers","Bridal Showers","An elegant prelude to the wedding day.","Un preludio elegante al día de la boda."],
-  ["Gender Reveals","Gender Reveals","A joyful reveal, beautifully staged.","Una revelación alegre, bellamente escenificada."],
-  ["Marriage Proposals","Pedidas de mano","The question, staged like a film scene.","La pregunta, escenificada como escena de cine."],
-  ["Anniversaries","Aniversarios","Love stories celebrated in style.","Historias de amor celebradas con estilo."],
-  ["First Communions","Primeras comuniones","Serene, bright and meaningful gatherings.","Encuentros serenos, luminosos y con significado."],
-  ["Corporate Events","Eventos corporativos","Brand experiences with boutique polish.","Experiencias de marca con acabado boutique."],
-  ["Christmas Events","Eventos navideños","Warm, golden holiday celebrations.","Celebraciones navideñas cálidas y doradas."]
-];
-var WEDDING_TYPES = [["Beach Weddings","Bodas en la playa"],["Garden Weddings","Bodas en jardín"],["Luxury Weddings","Bodas de lujo"],["Intimate Weddings","Bodas íntimas"],["Destination Weddings","Bodas destino"],["Traditional Weddings","Bodas tradicionales"],["Modern Weddings","Bodas modernas"],["Romantic Weddings","Bodas románticas"]];
-var WEDDING_SERVICES = [["Creative concept","Concepto creativo"],["Ceremony design","Diseño de la ceremonia"],["Reception decoration","Decoración de recepción"],["Floral arches","Arcos florales"],["Centerpieces","Centros de mesa"],["Tablescape design","Diseño de mesas"],["Furniture","Mobiliario"],["Lighting","Iluminación"],["Vendor coordination","Coordinación de proveedores"],["Service staff","Personal de servicio"],["Setup and breakdown","Montaje y desmontaje"]];
-var FLOWERS = [
-  ["Bridal Bouquets","Ramos de novia"],["Centerpieces","Centros de mesa"],["Floral Arches","Arcos florales"],["Flower Walls","Paredes de flores"],
-  ["Floral Installations","Instalaciones florales"],["Suspended Decor","Decoración suspendida"],["Ceremony Flowers","Flores para ceremonias"],["Custom Arrangements","Arreglos personalizados"],
-  ["Staircase Decor","Decoración de escaleras"],["Entrance Decor","Decoración de entradas"]
-];
-var RENTALS = [
-  ["Tables","Mesas","Round, rectangular and sweetheart tables.","Mesas redondas, rectangulares y de novios."],
-  ["Chairs","Sillas","Ceremony and reception seating.","Sillas para ceremonia y recepción."],
-  ["Sofas","Sofás","Lounge statement pieces.","Piezas protagonistas para lounge."],
-  ["Lounge Areas","Salas lounge","Complete lounge vignettes.","Viñetas lounge completas."],
-  ["Cocktail Tables","Mesas de cóctel","For cocktail hour mingling.","Para la hora del cóctel."],
-  ["Bars","Barras","Elegant bar fronts.","Frentes de barra elegantes."],
-  ["Kids Furniture","Mobiliario infantil","Scaled pieces for little guests.","Piezas a escala para los pequeños."],
-  ["Linens","Mantelería","Tablecloths and napkins.","Manteles y servilletas."],
-  ["Tableware","Vajillas","Chargers and dinnerware.","Bajoplatos y vajillas."],
-  ["Glassware","Cristalería","Stemware and tumblers.","Copas y vasos."],
-  ["Flatware","Cubiertos","Gold and classic sets.","Juegos dorados y clásicos."],
-  ["Candelabras","Candelabros","Candlelight, elevated.","Luz de velas, elevada."],
-  ["Pedestals","Pedestales","For florals and cakes.","Para flores y pasteles."],
-  ["Backdrops","Fondos decorativos","Photo and ceremony backdrops.","Fondos para fotos y ceremonia."],
-  ["Lighting Elements","Elementos de iluminación","Warm ambient accents.","Acentos de luz cálida."],
-  ["Marquee Letters","Letras luminosas","Names and initials in lights.","Nombres e iniciales con luces."]
-];
-var CATERING = [
-  ["International Catering","Catering internacional","Menus composed for your guests.","Menús compuestos para tus invitados.",0],
-  ["Venezuelan Gastronomy","Gastronomía venezolana","Tequeños, mini arepas and beloved flavors.","Tequeños, mini arepas y sabores queridos.",1],
-  ["American Gastronomy","Gastronomía estadounidense","Classic celebration favorites.","Clásicos favoritos de celebración.",1],
-  ["Food Stations","Estaciones de comida","Interactive stations for every taste.","Estaciones interactivas para cada gusto.",1],
-  ["Cocktails & Bartenders","Cócteles y bartenders","Signature drinks, professionally served.","Cócteles de autor, servidos profesionalmente.",1],
-  ["Pasapalos & Canapés","Pasapalos y canapés","Bite-size elegance for cocktail hour.","Elegancia en bocados para el cóctel.",1],
-  ["Cheese Tables","Mesas de quesos","Abundant, styled grazing tables.","Mesas abundantes con estilismo.",1],
-  ["Dessert Tables","Mesas de postres","A sweet finale, beautifully styled.","Un final dulce, bellamente presentado.",0],
-  ["Wedding Cakes","Pastelería de bodas","Cakes as the centerpiece.","Pasteles como pieza central.",1],
-  ["Beverage Service","Servicio de bebidas","Full beverage service options.","Opciones completas de bebidas.",1],
-  ["Late Night Snacks","Late Night Snacks","A delicious second act.","Un delicioso segundo acto.",1],
-  ["Hora Loca Venezolana","Hora loca venezolana","The party within the party.","La fiesta dentro de la fiesta.",0]
-];
-var TEAM = [
-  ["Founder & Creative Director","Fundadora y directora creativa","The vision behind every celebration.","La visión detrás de cada celebración."],
-  ["Event Designers","Event Designers","Concepts, palettes and styling.","Conceptos, paletas y estilismo."],
-  ["Wedding Planners","Wedding Planners","Timelines and calm coordination.","Cronogramas y coordinación serena."],
-  ["Floral Designers","Diseñadores florales","Blooms composed like art.","Flores compuestas como arte."],
-  ["Coordinators","Coordinadores","Every vendor, in harmony.","Cada proveedor, en armonía."],
-  ["Decorators","Decoradores","Details that make the scene.","Detalles que crean la escena."],
-  ["Setup Crew","Personal de montaje","Transformations, on schedule.","Transformaciones, a tiempo."],
-  ["Servers & Bartenders","Meseros y bartenders","Warm, polished service.","Servicio cálido y pulido."]
-];
-var PORTFOLIO = [
-  ["Golden Hour Vows","Votos al atardecer","Weddings","Bodas","Romantic Garden","Jardín romántico"],
-  ["Navy & Gold Reception","Recepción azul y dorada","Weddings","Bodas","Classic Luxury","Lujo clásico"],
-  ["Butterfly Baby Shower","Baby shower mariposas","Baby Showers","Baby Showers","Romantic Garden","Jardín romántico"],
-  ["Milestone Fifty","Cincuenta aniversario","Birthdays","Cumpleaños","Glamour","Glamour"],
-  ["Beach Proposal","Pedida en la playa","Marriage Proposals","Pedidas de mano","Tropical Miami","Miami tropical"],
-  ["Lilac Sweet Sixteen","Sweet sixteen lila","Sweet Sixteen","Sweet Sixteen","Modern Elegance","Elegancia moderna"],
-  ["Christmas in Gold","Navidad en dorado","Christmas Events","Eventos navideños","Classic Luxury","Lujo clásico"],
-  ["Corporate Soirée","Velada corporativa","Corporate Events","Eventos corporativos","Minimalist","Minimalista"],
-  ["Baptism in Ivory","Bautizo en marfil","Baptisms","Bautizos","Romantic Garden","Jardín romántico"]
-];
-var JOURNAL = [
-  ["Miami Wedding Trends","Tendencias de bodas en Miami","What couples are loving this season.","Lo que las parejas aman esta temporada."],
-  ["Something Old, Something New","Algo viejo, algo nuevo","Four details every bride should carry.","Cuatro detalles que toda novia debe llevar."],
-  ["Venezuelan Traditions","Tradiciones venezolanas","Hora loca, tequeños and joyful customs.","Hora loca, tequeños y costumbres alegres."],
-  ["Choosing Your Palette","Cómo elegir tu paleta","Color stories that photograph beautifully.","Historias de color que fotografían hermoso."],
-  ["Tablescape Inspiration","Inspiración de mesas","Layers, candlelight and texture.","Capas, velas y textura."],
-  ["Planning a Baptism","Organizar un bautizo","A serene guide for families.","Una guía serena para familias."]
-];
-var STYLES = ["Classic Luxury","Modern Elegance","Romantic Garden","Tropical Miami","Boho Chic","Mediterranean","Glamour","Minimalist","Vintage","Personalized Theme"];
-var PALETTE_CHOICES = [["#07182C","Navy & Gold","Azul y dorado"],["#FAF7F2","Ivory & Blush","Marfil y rosa"],["#A5AE99","Sage & Cream","Salvia y crema"],["#D9B9B0","Dusty Rose","Rosa empolvado"],["#E9DFD3","Sand & Champagne","Arena y champaña"],["#7a2e35","Burgundy & Gold","Borgoña y dorado"]];
-var SERVICES_CHOICES = [["Full Design","Diseño completo"],["Floral Design","Diseño floral"],["Rentals","Alquileres"],["Catering","Catering"],["Coordination","Coordinación"],["Staffing","Personal de servicio"],["Lighting","Iluminación"],["Photography Referral","Referencia de fotografía"]];
+var RENTALS=[
+{cat:'seating',img:'lounge',en:'Velvet Lounge Sofa',es:'Sofá lounge de terciopelo',color:{en:'Ivory / emerald',es:'Marfil / esmeralda'},dim:'210 × 90 cm'},
+{cat:'seating',img:'tablescape',en:'Gold Chiavari Chair',es:'Silla Chiavari dorada',color:{en:'Champagne gold',es:'Dorado champaña'},dim:'40 × 92 cm'},
+{cat:'tables',img:'hero',en:'Imperial Banquet Table',es:'Mesa imperial de banquete',color:{en:'Natural linen',es:'Lino natural'},dim:'240 × 110 cm'},
+{cat:'tables',img:'anniversary',en:'Round Gala Table',es:'Mesa redonda de gala',color:{en:'Ivory',es:'Marfil'},dim:'Ø 180 cm'},
+{cat:'bars',img:'bar',en:'Signature Bar',es:'Barra signature',color:{en:'Navy & gold',es:'Azul noche y dorado'},dim:'200 × 110 cm'},
+{cat:'decor',img:'quince',en:'Illuminated Numbers',es:'Números luminosos',color:{en:'Warm white',es:'Blanco cálido'},dim:'120 cm alto'},
+{cat:'decor',img:'flowers',en:'Floral Arch Structure',es:'Estructura de arco floral',color:{en:'Gold metal',es:'Metal dorado'},dim:'260 × 240 cm'},
+{cat:'tableware',img:'dessert',en:'Dessert Display Set',es:'Set de mesa de postres',color:{en:'Gold & crystal',es:'Dorado y cristal'},dim:'Set 12 piezas'}];
+var RENTAL_CATS=[['all',{en:'All',es:'Todo'}],['seating',{en:'Seating & Lounge',es:'Sillas y lounge'}],['tables',{en:'Tables',es:'Mesas'}],['bars',{en:'Bars',es:'Barras'}],['decor',{en:'Decor & Lighting',es:'Decoración e iluminación'}],['tableware',{en:'Tableware',es:'Vajilla y cristalería'}]];
 
-/* ---------- State ---------- */
-var favorites = {};
-try { favorites = JSON.parse(localStorage.getItem("may-favorites") || "{}"); } catch (e) { favorites = {}; }
-var selection = {}; /* rental index -> qty */
-var portfolioFilter = "All";
+var CATERING=[
+['International catering','Catering internacional',0],['Venezuelan gastronomy','Gastronomía venezolana',1],['American gastronomy','Gastronomía estadounidense',0],
+['Food stations','Estaciones de comida',1],['Tequeños','Tequeños',1],['Mini arepas','Mini arepas',1],['Venezuelan food station','Estación venezolana',1],
+['Cocktails & bartenders','Cócteles y bartenders',1],['Pasapalos & canapés','Pasapalos y canapés',1],['Cheese tables','Mesas de quesos',0],
+['Dessert tables','Mesas de postres',1],['Wedding pastry','Pastelería de bodas',0],['Beverage service','Servicio de bebidas',1],
+['Late Night Snacks','Late Night Snacks',1],['Hora loca venezolana','Hora loca venezolana',1]];
 
-/* ---------- Renderers ---------- */
-function renderCelebrations() {
-  document.getElementById("celebration-grid").innerHTML = CELEBRATIONS.map(function (c, i) {
-    return '<button class="card" data-celebration="' + i + '">' + artDiv(i, t(c[0], c[1])) +
-      '<div class="card-body"><h3>' + esc(t(c[0], c[1])) + '</h3><p>' + esc(t(c[2], c[3])) + '</p></div></button>';
-  }).join("");
-}
-function renderWeddings() {
-  document.getElementById("wedding-types").innerHTML = WEDDING_TYPES.map(function (w) { return '<span class="chip">' + esc(t(w[0], w[1])) + '</span>'; }).join("");
-  document.getElementById("wedding-services").innerHTML = WEDDING_SERVICES.map(function (w) { return '<li>' + esc(t(w[0], w[1])) + '</li>'; }).join("");
-  var wa = document.getElementById("wedding-art");
-  wa.innerHTML = artSVG(4, t("Wedding inspiration","Inspiración de boda"));
-  wa.setAttribute("data-tag", t("Inspiration","Inspiración"));
-  var ca = document.getElementById("contact-art");
-  ca.innerHTML = artSVG(0, t("May Event Design inspiration","Inspiración May Event Design"));
-  ca.setAttribute("data-tag", t("Inspiration","Inspiración"));
-}
-function renderFlowers() {
-  document.getElementById("flower-grid").innerHTML = FLOWERS.map(function (f, i) {
-    return '<div class="card">' + artDiv(i + 2, t(f[0], f[1])) + '<div class="card-body"><h3>' + esc(t(f[0], f[1])) + '</h3></div></div>';
-  }).join("");
-}
-function renderRentals() {
-  document.getElementById("rental-grid").innerHTML = RENTALS.map(function (r, i) {
-    var q = selection[i] || 0;
-    return '<div class="card">' + artDiv(i + 1, t(r[0], r[1])) +
-      '<div class="card-body"><h3>' + esc(t(r[0], r[1])) + '</h3><p>' + esc(t(r[2], r[3])) + '</p>' +
-      '<div class="qty"><button data-qty="-1" data-i="' + i + '" aria-label="Less">−</button><b>' + q + '</b><button data-qty="1" data-i="' + i + '" aria-label="More">+</button>' +
-      '<span style="color:var(--muted);font-size:.85rem">' + esc(t("quantity","cantidad")) + '</span></div>' +
-      '<button class="add' + (q > 0 ? " in" : "") + '" data-add="' + i + '">' + esc(q > 0 ? t("In your selection ✓","En tu selección ✓") : t("Add to Inquiry","Agregar a cotización")) + '</button></div></div>';
-  }).join("");
-  var items = Object.keys(selection).filter(function (k) { return selection[k] > 0; });
-  var bar = document.getElementById("selection-bar");
-  bar.classList.toggle("show", items.length > 0);
-  document.getElementById("selection-text").textContent = items.length
-    ? t(items.length + " rental item(s) selected", items.length + " artículo(s) seleccionado(s)") : "";
-}
-function renderCatering() {
-  document.getElementById("catering-grid").innerHTML = CATERING.map(function (c, i) {
-    var badge = c[4] ? t("External partner · subject to confirmation","Proveedor externo · sujeto a confirmación")
-                     : t("May Event Design · subject to confirmation","May Event Design · sujeto a confirmación");
-    return '<div class="card">' + artDiv(i + 3, t(c[0], c[1])) +
-      '<div class="card-body"><h3>' + esc(t(c[0], c[1])) + '</h3><p>' + esc(t(c[2], c[3])) + '</p>' +
-      '<p class="note">' + esc(badge) + '</p></div></div>';
-  }).join("");
-}
-function renderTeam() {
-  document.getElementById("team-grid").innerHTML = TEAM.map(function (m, i) {
-    return '<div class="card">' + artDiv(i + 5, t(m[0], m[1])) +
-      '<div class="card-body"><h3>' + esc(t(m[0], m[1])) + '</h3><p>' + esc(t(m[2], m[3])) + '</p>' +
-      '<p class="note">' + esc(t("Profile to be completed with verified name and photo.","Perfil por completar con nombre y foto verificados.")) + '</p></div></div>';
-  }).join("");
-}
-function renderPortfolio() {
-  var cats = ["All"].concat(PORTFOLIO.map(function (p) { return p[2]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }));
-  document.getElementById("portfolio-filters").innerHTML = cats.map(function (c) {
-    var label = c === "All" ? t("All","Todos") : (function(){ var m = PORTFOLIO.filter(function(p){return p[2]===c;})[0]; return t(m[2], m[3]); })();
-    return '<button class="chip' + (portfolioFilter === c ? " on" : "") + '" data-filter="' + esc(c) + '">' + esc(label) + '</button>';
-  }).join("");
-  document.getElementById("portfolio-grid").innerHTML = PORTFOLIO.map(function (p, i) {
-    if (portfolioFilter !== "All" && p[2] !== portfolioFilter) return "";
-    return '<div class="card" style="position:relative">' +
-      '<button class="fav' + (favorites[i] ? " on" : "") + '" data-fav="' + i + '" aria-label="Favorite">♥</button>' +
-      '<button data-portfolio="' + i + '" style="all:unset;cursor:pointer;display:block;width:100%">' + artDiv(i, t(p[0], p[1])) +
-      '<div class="card-body"><h3>' + esc(t(p[0], p[1])) + '</h3><p>' + esc(t(p[2], p[3])) + ' · ' + esc(t(p[4], p[5])) + '</p></div></button></div>';
-  }).join("");
-}
-function renderJournal() {
-  document.getElementById("journal-grid").innerHTML = JOURNAL.map(function (j, i) {
-    return '<button class="card" data-journal="' + i + '">' + artDiv(i + 6, t(j[0], j[1])) +
-      '<div class="card-body"><h3>' + esc(t(j[0], j[1])) + '</h3><p>' + esc(t(j[2], j[3])) + '</p></div></button>';
-  }).join("");
-}
-function renderBA() {
-  document.getElementById("ba-before").innerHTML =
-    '<svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%"><rect width="1200" height="480" fill="#d8d2c8"/><rect y="360" width="1200" height="120" fill="#b9b0a1"/><g fill="#c4bcae"><rect x="120" y="90" width="180" height="270"/><rect x="510" y="90" width="180" height="270"/><rect x="900" y="90" width="180" height="270"/></g></svg>';
-  document.getElementById("ba-after").innerHTML =
-    '<svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%"><defs><linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07182C"/><stop offset="1" stop-color="#7a5a3a"/></linearGradient></defs><rect width="1200" height="480" fill="url(#bag)"/><g fill="#FAF7F2"><path d="M420 480 L500 210 Q600 150 700 210 L780 480 L720 480 L665 260 Q600 225 535 260 L480 480 Z"/></g><g fill="#D9B9B0"><circle cx="505" cy="215" r="34"/><circle cx="575" cy="172" r="40"/><circle cx="645" cy="172" r="40"/><circle cx="700" cy="215" r="34"/></g><g fill="#F7DDAE"><circle cx="240" cy="330" r="10"/><circle cx="960" cy="330" r="10"/><circle cx="180" cy="390" r="8"/><circle cx="1020" cy="390" r="8"/><circle cx="600" cy="90" r="12"/></g><rect y="430" width="1200" height="50" fill="#07182C" opacity=".55"/></svg>';
+var TEAM=[
+[{en:'Founder & Creative Director',es:'Fundadora y directora creativa'},{en:'The eye behind May: concept, palette and the final scene.',es:'La mirada detrás de May: concepto, paleta y la escena final.'}],
+[{en:'Event Designers',es:'Diseñadores de eventos'},{en:'Moodboards, layouts and every visual decision.',es:'Moodboards, planos y cada decisión visual.'}],
+[{en:'Wedding Planners',es:'Wedding planners'},{en:'Timelines, vendors and a calm, exact day.',es:'Cronogramas, proveedores y un día sereno y exacto.'}],
+[{en:'Floral Designers',es:'Diseñadores florales'},{en:'Arches, bouquets and installations in bloom.',es:'Arcos, ramos e instalaciones en flor.'}],
+[{en:'Coordinators',es:'Coordinadores'},{en:'The flow of the celebration, minute by minute.',es:'El ritmo de la celebración, minuto a minuto.'}],
+[{en:'Decorators & Setup Crew',es:'Decoradores y montaje'},{en:'Servers, bartenders and support staff, to measure.',es:'Meseros, bartenders y personal de apoyo, a la medida.'}]];
+
+var PROJECTS=[
+{img:'hero',cat:'weddings',en:'Golden Hour by the Bay',es:'Hora dorada en la bahía',palette:['#D9B9B0','#D4AF70','#FAF7F2','#07182C'],sen:'A long imperial table facing the Miami skyline, blush florals and candlelight as the sky turned rose.',ses:'Una mesa imperial frente al skyline de Miami, flores rosadas y velas mientras el cielo se volvía rosa.',svc:{en:'Concept · Florals · Tablescaping · Lighting',es:'Concepto · Flores · Mesas · Iluminación'}},
+{img:'ceremony',cat:'weddings',en:'Vows in White',es:'Votos en blanco',palette:['#FFFFFF','#E9DFD3','#A5AE99'],sen:'A driftwood arch dressed in white roses and flowing fabric, barefoot on the sand.',ses:'Un arco de madera con rosas blancas y tela fluida, descalzos sobre la arena.',svc:{en:'Ceremony design · Floral arch',es:'Diseño de ceremonia · Arco floral'}},
+{img:'quince',cat:'celebrations',en:'Fifteen in Bloom',es:'Quince en flor',palette:['#D9B9B0','#D4AF70','#FAF7F2'],sen:'Blush balloons, cherry blossoms and illuminated numbers for a fairytale quince.',ses:'Globos rosados, flores de cerezo y números luminosos para unos quince de cuento.',svc:{en:'Backdrop · Balloons · Dessert table',es:'Fondo · Globos · Mesa de postres'}},
+{img:'tablescape',cat:'weddings',en:'Crystal & Candlelight',es:'Cristal y velas',palette:['#FFFFFF','#D4AF70','#E9DFD3'],sen:'White roses, gold-rimmed crystal and tall taper candles in a ballroom glow.',ses:'Rosas blancas, cristal con borde dorado y velas altas en el resplandor del salón.',svc:{en:'Tablescaping · Centerpieces',es:'Mesas · Centros de mesa'}},
+{img:'babyshower',cat:'celebrations',en:'Little Butterfly',es:'Pequeña mariposa',palette:['#D9B9B0','#A5AE99','#C9B8D9'],sen:'Pastel balloons and butterflies to welcome a baby girl.',ses:'Globos pastel y mariposas para recibir a una bebé.',svc:{en:'Backdrop · Balloons · Sweets',es:'Fondo · Globos · Dulces'}},
+{img:'corporate',cat:'corporate',en:'The Navy Gala',es:'La gala azul noche',palette:['#07182C','#D4AF70','#FFFFFF'],sen:'A corporate gala in navy and gold with editorial lighting.',ses:'Una gala corporativa en azul noche y dorado con iluminación editorial.',svc:{en:'Production · Lighting · Staffing',es:'Producción · Iluminación · Personal'}},
+{img:'proposal',cat:'celebrations',en:'She Said Yes by the Sea',es:'Dijo que sí junto al mar',palette:['#B23A48','#FAF7F2','#D4AF70'],sen:'A heart of red roses on the sand and one unforgettable question.',ses:'Un corazón de rosas rojas en la arena y una pregunta inolvidable.',svc:{en:'Proposal design · Florals',es:'Diseño de pedida · Flores'}},
+{img:'christmas',cat:'corporate',en:'A Golden Christmas',es:'Una Navidad dorada',palette:['#7A2E2E','#D4AF70','#2E4A3A'],sen:'Evergreen, gold and candlelight for a holiday celebration.',ses:'Verde perenne, dorado y velas para una celebración navideña.',svc:{en:'Decor · Tablescaping',es:'Decoración · Mesas'}}];
+var PORT_CATS=[['all',{en:'All',es:'Todo'}],['weddings',{en:'Weddings',es:'Bodas'}],['celebrations',{en:'Celebrations',es:'Celebraciones'}],['corporate',{en:'Corporate',es:'Corporativos'}],['fav',{en:'♥ Favorites',es:'♥ Favoritos'}]];
+
+var JOURNAL=[
+{img:'bouquet',cat:{en:'Wedding Traditions',es:'Tradiciones de boda'},en:'Something old, something new, something borrowed, something blue',es:'Algo viejo, algo nuevo, algo prestado y algo azul',pen:'Four details every bride should carry on her wedding day — and how we weave them into the design, from a grandmother’s brooch in the bouquet to a ribbon in May navy.',pes:'Cuatro detalles que toda novia debería llevar el día de su boda — y cómo los tejemos en el diseño, del broche de la abuela en el ramo a una cinta azul noche May.'},
+{img:'hero2',cat:{en:'Miami Weddings',es:'Bodas en Miami'},en:'Golden hour in Miami: planning around the light',es:'La hora dorada en Miami: planificar según la luz',pen:'Ceremony at five, portraits at six, dinner as the skyline lights up. How we time a Miami celebration so every photograph glows.',pes:'Ceremonia a las cinco, retratos a las seis, cena cuando se enciende el skyline. Cómo cronometramos una celebración en Miami para que cada foto brille.'},
+{img:'catering',cat:{en:'Venezuelan Traditions',es:'Tradiciones venezolanas'},en:'Tequeños at midnight: the hora loca, May style',es:'Tequeños a medianoche: la hora loca, estilo May',pen:'When the party peaks, out come the tequeños, mini arepas and the hora loca. A beloved Venezuelan tradition, staged with elegance.',pes:'Cuando la fiesta llega a su cima, salen los tequeños, las mini arepas y la hora loca. Una tradición venezolana querida, escenificada con elegancia.'}];
+
+var $=function(s){return document.querySelector(s)};
+var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+function t(){return T[lang]}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var toastTimer;
+function toast(msg){var el=$('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.classList.remove('show')},2600)}
+function waLink(text){var base=WHATSAPP_NUMBER?('https://wa.me/'+WHATSAPP_NUMBER):'https://wa.me/';return base+'?text='+encodeURIComponent(text)}
+
+/* state */
+var rentalSel=JSON.parse(localStorage.getItem('may-rentals')||'{}');
+var rentalQty={};
+var favs=JSON.parse(localStorage.getItem('may-favs')||'[]');
+var rentalFilter='all',portFilter='all';
+
+function renderStatic(){
+  document.documentElement.lang=lang;
+  $$('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(t()[k])el.textContent=t()[k]});
+  $('#heroTitle').innerHTML=t().heroTitle;$('#maniTitle').innerHTML=t().maniTitle;$('#celTitle').innerHTML=t().celTitle;
+  $('#wedTitle').innerHTML=t().wedTitle;$('#flowTitle').innerHTML=t().flowTitle;$('#rentTitle').innerHTML=t().rentTitle;
+  $('#catTitle').innerHTML=t().catTitle;$('#teamTitle').innerHTML=t().teamTitle;$('#portTitle').innerHTML=t().portTitle;
+  $('#transTitle').innerHTML=t().transEyebrow==='The Transformation'?'The <em>Transformation</em>':'La <em>transformación</em>';
+  $('#desTitle').innerHTML=lang==='en'?'Design Your <em>Dream Event</em>':'Diseña tu <em>evento soñado</em>';
+  $('#folTitle').innerHTML=t().folTitle;$('#jouTitle').innerHTML=t().jouTitle;$('#conTitle').innerHTML=t().conTitle;
+  $('#selTitle').innerHTML=t().selTitle;$('#floatPill').textContent=t().floatPill;
+  $('#langEn').classList.toggle('on',lang==='en');$('#langEs').classList.toggle('on',lang==='es');
+  var nav=t().nav.map(function(n){return '<a href="'+n[1]+'">'+esc(n[0])+'</a>'}).join('');
+  $('#mainNav').innerHTML=nav;$('#footNav').innerHTML=nav;$('#footSmall').innerHTML=t().footSmall;
+  $('#maniChips').innerHTML=t().maniChips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('');
+  $('#wedChips').innerHTML=t().wedChips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('');
+  $('#wedServices').innerHTML=t().wedServices.map(function(s){return '<li>'+esc(s)+'</li>'}).join('');
+  $('#flowList').innerHTML=t().flowList.map(function(f,i){return '<li><span class="num">'+('0'+(i+1)).slice(-2)+'</span><span class="ft">'+esc(f)+'</span></li>'}).join('');
+  $('#catList').innerHTML=CATERING.map(function(c){var may=c[2]===1;return '<li><span class="cn">'+esc(lang==='en'?c[0]:c[1])+'</span><span class="tag '+(may?'may':'partner')+'">'+esc(may?t().mayStudio:t().partner)+'</span></li>'}).join('');
+  $('#teamGrid').innerHTML=TEAM.map(function(m){return '<article class="tcard reveal in"><div class="role">'+esc(m[0][lang])+'</div><h3>'+esc(m[0][lang])+'</h3><p>'+esc(m[1][lang])+'</p></article>'}).join('');
+  $('#quickType').innerHTML=CELEBRATIONS.map(function(c){return '<option>'+esc(c[lang])+'</option>'}).join('');
+  var ig=['quince','bouquet','hero','babyshower','tablescape','proposal'];
+  $('#igGrid').innerHTML=ig.map(function(im){return '<a href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener"><img src="assets/'+im+'.jpg" alt="May Event Design on Instagram" loading="lazy"><span class="insp">'+esc(t().insp)+'</span></a>'}).join('');
+  $('#journalGrid').innerHTML=JOURNAL.map(function(j,i){return '<article class="jcard" data-journal="'+i+'"><div class="ph"><img src="assets/'+j.img+'.jpg" alt="" loading="lazy"><span class="insp">'+esc(t().insp)+'</span></div><div class="body"><div class="cat">'+esc(j.cat[lang])+'</div><h3>'+esc(j[lang])+'</h3><p>'+esc(lang==='en'?j.pen:j.pes)+'</p><p style="margin-top:16px;color:var(--gold2);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:700">'+esc(t().readMore)+' →</p></div></article>'}).join('');
+  $$('[data-journal]').forEach(function(el){el.addEventListener('click',function(){openJournal(+el.getAttribute('data-journal'))})});
 }
 
-/* ---------- Modal ---------- */
-function openModal(html) {
-  document.getElementById("modal-content").innerHTML = html;
-  document.getElementById("modal").classList.add("open");
-}
-function closeModal() { document.getElementById("modal").classList.remove("open"); }
-document.getElementById("modal-close").addEventListener("click", closeModal);
-document.getElementById("modal").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
-document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
-
-function celebrationModal(i) {
-  var c = CELEBRATIONS[i];
-  openModal(artDiv(i, t(c[0], c[1])) + '<div class="modal-body"><p class="eyebrow">' + esc(t("Selected Celebrations","Celebraciones destacadas")) + '</p>' +
-    '<h2>' + esc(t(c[0], c[1])) + '</h2><p class="lead">' + esc(t(c[2], c[3])) + '</p>' +
-    '<div class="grid g3" style="margin-top:1.4rem">' + [0,1,2].map(function (k) {
-      return '<div class="card">' + artDiv(i + k + 1, t(c[0], c[1])) + '</div>';
-    }).join("") + '</div>' +
-    '<p class="note">' + esc(t("Inspiration imagery until the authorized portfolio is published.","Imágenes de inspiración hasta publicar el portafolio autorizado.")) + '</p>' +
-    '<p style="margin-top:1.4rem"><a class="btn solid" href="#design" onclick="closeModal()">' + esc(t("Plan This Celebration","Planificar esta celebración")) + '</a></p></div>');
-}
-function portfolioModal(i) {
-  var p = PORTFOLIO[i];
-  openModal(artDiv(i, t(p[0], p[1])) + '<div class="modal-body"><p class="eyebrow">' + esc(t(p[2], p[3])) + ' · ' + esc(t(p[4], p[5])) + '</p>' +
-    '<h2>' + esc(t(p[0], p[1])) + '</h2>' +
-    '<p class="lead">' + esc(t("A design concept in the May Event Design signature: navy depth, champagne gold and editorial romance. Published as inspiration until the studio's authorized portfolio is released.",
-      "Un concepto de diseño con la firma de May Event Design: profundidad azul noche, dorado champaña y romanticismo editorial. Publicado como inspiración hasta lanzar el portafolio autorizado del estudio.")) + '</p>' +
-    '<p style="margin-top:1.4rem;display:flex;gap:1rem;flex-wrap:wrap"><button class="btn" data-fav="' + i + '">' + esc(favorites[i] ? t("Saved ♥","Guardado ♥") : t("Save Favorite","Guardar favorito")) + '</button>' +
-    '<a class="btn solid" href="#design" onclick="closeModal()">' + esc(t("Request a Similar Event","Solicitar un evento similar")) + '</a></p></div>');
-}
-function journalModal(i) {
-  var j = JOURNAL[i];
-  openModal(artDiv(i + 6, t(j[0], j[1])) + '<div class="modal-body"><p class="eyebrow">The May Journal</p>' +
-    '<h2>' + esc(t(j[0], j[1])) + '</h2><p class="lead">' + esc(t(j[2], j[3])) + '</p>' +
-    '<p style="margin-top:1rem">' + esc(t("Full articles are published by the studio in English and Spanish. Follow @mayeventdesign for weekly inspiration from Miami.",
-      "Los artículos completos los publica el estudio en inglés y español. Sigue a @mayeventdesign para inspiración semanal desde Miami.")) + '</p>' +
-    '<p style="margin-top:1.4rem"><a class="btn solid" href="https://www.instagram.com/mayeventdesign/" target="_blank" rel="noopener">Instagram</a></p></div>');
+function renderMosaic(){
+  $('#mosaic').innerHTML=CELEBRATIONS.map(function(c,i){
+    return '<article class="mcard'+(i===0?' big':'')+'" data-cel="'+i+'"><img src="assets/'+c.img+'.jpg" alt="'+esc(c[lang])+'" loading="lazy"><span class="insp">'+esc(t().insp)+'</span><div class="mc-txt"><h3>'+esc(c[lang])+'</h3><div class="view">'+esc(t().viewGallery)+' →</div></div></article>';
+  }).join('');
+  $$('[data-cel]').forEach(function(el){el.addEventListener('click',function(){openCelebration(+el.getAttribute('data-cel'))})});
 }
 
-/* ---------- Wizard: Design Your Dream Event ---------- */
-var wiz = { step: 0, type: "", date: "", city: "", guests: "", style: "", palette: "", services: {}, budget: "", notes: "", name: "", email: "", phone: "" };
-var WIZ_STEPS = 7;
-function wizSummary() {
-  var lines = [];
-  lines.push(t("Hello May Event Design! I would love to receive more information about planning my upcoming event.",
-               "¡Hola, May Event Design! Me encantaría recibir información para organizar mi próximo evento."));
-  lines.push("");
-  if (wiz.type) lines.push(t("Event type: ","Tipo de evento: ") + wiz.type);
-  if (wiz.date) lines.push(t("Tentative date: ","Fecha tentativa: ") + wiz.date);
-  if (wiz.city) lines.push(t("City / venue: ","Ciudad / lugar: ") + wiz.city);
-  if (wiz.guests) lines.push(t("Guests: ","Invitados: ") + wiz.guests);
-  if (wiz.style) lines.push(t("Style: ","Estilo: ") + wiz.style);
-  if (wiz.palette) lines.push(t("Palette: ","Paleta: ") + wiz.palette);
-  var svcs = Object.keys(wiz.services).filter(function (k) { return wiz.services[k]; });
-  if (svcs.length) lines.push(t("Services: ","Servicios: ") + svcs.join(", "));
-  var rents = Object.keys(selection).filter(function (k) { return selection[k] > 0; })
-    .map(function (k) { return t(RENTALS[k][0], RENTALS[k][1]) + " ×" + selection[k]; });
-  if (rents.length) lines.push(t("Rentals: ","Alquileres: ") + rents.join(", "));
-  var favs = Object.keys(favorites).filter(function (k) { return favorites[k]; })
-    .map(function (k) { return t(PORTFOLIO[k][0], PORTFOLIO[k][1]); });
-  if (favs.length) lines.push(t("Favorite looks: ","Looks favoritos: ") + favs.join(", "));
-  if (wiz.budget) lines.push(t("Approximate budget (USD): ","Presupuesto aproximado (USD): ") + wiz.budget);
-  if (wiz.notes) lines.push(t("Inspiration notes: ","Notas de inspiración: ") + wiz.notes);
-  if (wiz.name) lines.push(t("Name: ","Nombre: ") + wiz.name);
-  if (wiz.email) lines.push("Email: " + wiz.email);
-  if (wiz.phone) lines.push(t("Phone: ","Teléfono: ") + wiz.phone);
-  return lines.join("\n");
+function renderRentals(){
+  $('#rentalFilters').innerHTML=RENTAL_CATS.map(function(c){return '<button data-rf="'+c[0]+'" class="'+(rentalFilter===c[0]?'on':'')+'">'+esc(c[1][lang])+'</button>'}).join('');
+  $$('[data-rf]').forEach(function(b){b.addEventListener('click',function(){rentalFilter=b.getAttribute('data-rf');renderRentals()})});
+  $('#rentalGrid').innerHTML=RENTALS.map(function(r,i){
+    if(rentalFilter!=='all'&&r.cat!==rentalFilter)return '';
+    var q=rentalQty[i]||1,sel=rentalSel[i];
+    return '<article class="rcard"><div class="ph"><img src="assets/'+r.img+'.jpg" alt="'+esc(r[lang])+'" loading="lazy"><span class="insp">'+esc(t().insp)+'</span></div><div class="body"><h3>'+esc(r[lang])+'</h3><div class="meta">'+esc(r.color[lang])+' · '+esc(r.dim)+'</div><div class="row"><span class="qty"><button data-q="-1" data-i="'+i+'" aria-label="-">−</button><b>'+q+'</b><button data-q="1" data-i="'+i+'" aria-label="+">+</button></span><button class="addbtn'+(sel?' added':'')+'" data-add="'+i+'">'+esc(sel?t().added+' ('+sel+')':t().addQuote)+'</button></div></div></article>';
+  }).join('');
+  $$('[data-q]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-i');rentalQty[i]=Math.max(1,(rentalQty[i]||1)+(+b.getAttribute('data-q')));renderRentals()})});
+  $$('[data-add]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-add');
+    if(rentalSel[i])delete rentalSel[i];else{rentalSel[i]=rentalQty[i]||1;toast(RENTALS[i][lang]+' '+t().selAdded)}
+    localStorage.setItem('may-rentals',JSON.stringify(rentalSel));renderRentals();renderSelection();})});
+  renderSelection();
 }
-function waLink(text) {
-  var enc = encodeURIComponent(text);
-  return WHATSAPP_NUMBER ? "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + enc
-                         : "https://api.whatsapp.com/send?text=" + enc;
+function selectionText(){
+  var parts=Object.keys(rentalSel).map(function(i){return RENTALS[i][lang]+' × '+rentalSel[i]});
+  return parts.join(' · ');
 }
-function renderWizard() {
-  document.getElementById("wiz-steps").innerHTML = Array.from({length: WIZ_STEPS}, function (_, i) {
-    return '<span class="' + (i === wiz.step ? "on" : i < wiz.step ? "done" : "") + '">' + (i + 1) + '</span>';
-  }).join("");
-  var body = document.getElementById("wiz-body");
-  var h = "";
-  if (wiz.step === 0) {
-    h = '<div class="field"><label>' + esc(t("1 · Type of event","1 · Tipo de evento")) + '</label><div class="opts">' +
-      CELEBRATIONS.map(function (c) { var v = t(c[0], c[1]); return '<button class="opt' + (wiz.type === v ? " on" : "") + '" data-wiz-type="' + esc(v) + '">' + esc(v) + '</button>'; }).join("") + '</div></div>';
-  } else if (wiz.step === 1) {
-    h = '<div class="field"><label>' + esc(t("2 · Tentative date","2 · Fecha tentativa")) + '</label><input type="date" id="wiz-date" value="' + esc(wiz.date) + '"></div>' +
-        '<div class="field"><label>' + esc(t("3 · City and venue","3 · Ciudad y lugar")) + '</label><input id="wiz-city" placeholder="Miami, Florida" value="' + esc(wiz.city) + '"></div>' +
-        '<div class="field"><label>' + esc(t("4 · Number of guests","4 · Número de invitados")) + '</label><input id="wiz-guests" inputmode="numeric" placeholder="120" value="' + esc(wiz.guests) + '"></div>';
-  } else if (wiz.step === 2) {
-    h = '<div class="field"><label>' + esc(t("5 · Decoration style","5 · Estilo de decoración")) + '</label><div class="opts">' +
-      STYLES.map(function (s) { return '<button class="opt' + (wiz.style === s ? " on" : "") + '" data-wiz-style="' + esc(s) + '">' + esc(s) + '</button>'; }).join("") + '</div></div>' +
-      '<div class="field"><label>' + esc(t("6 · Color palette","6 · Paleta de colores")) + '</label><div class="swatches">' +
-      PALETTE_CHOICES.map(function (p) { var v = t(p[1], p[2]);
-        return '<button class="sw' + (wiz.palette === v ? " on" : "") + '" title="' + esc(v) + '" aria-label="' + esc(v) + '" data-wiz-palette="' + esc(v) + '" style="background:' + p[0] + '"></button>'; }).join("") +
-      '</div>' + (wiz.palette ? '<p class="note">' + esc(wiz.palette) + '</p>' : '') + '</div>';
-  } else if (wiz.step === 3) {
-    h = '<div class="field"><label>' + esc(t("7 · Services required","7 · Servicios requeridos")) + '</label><div class="opts">' +
-      SERVICES_CHOICES.map(function (s) { var v = t(s[0], s[1]);
-        return '<button class="opt' + (wiz.services[v] ? " on" : "") + '" data-wiz-service="' + esc(v) + '">' + esc(v) + '</button>'; }).join("") + '</div></div>' +
-      '<p class="note">' + esc(t("Your rental selection and favorite looks are attached automatically.","Tu selección de alquileres y looks favoritos se adjuntan automáticamente.")) + '</p>';
-  } else if (wiz.step === 4) {
-    h = '<div class="field"><label>' + esc(t("8 · Approximate budget (USD)","8 · Presupuesto aproximado (USD)")) + '</label>' +
-      '<select id="wiz-budget"><option value="">' + esc(t("Select a range","Selecciona un rango")) + '</option>' +
-      ["Under $5,000","$5,000 – $10,000","$10,000 – $25,000","$25,000 – $50,000","$50,000+"].map(function (b) {
-        return '<option' + (wiz.budget === b ? " selected" : "") + '>' + b + '</option>'; }).join("") + '</select></div>' +
-      '<div class="field"><label>' + esc(t("9 · Inspiration notes","9 · Notas de inspiración")) + '</label>' +
-      '<textarea id="wiz-notes" rows="3" placeholder="' + esc(t("Links or ideas you love…","Enlaces o ideas que amas…")) + '">' + esc(wiz.notes) + '</textarea></div>';
-  } else if (wiz.step === 5) {
-    h = '<div class="field"><label>' + esc(t("10 · Your name","10 · Tu nombre")) + '</label><input id="wiz-name" autocomplete="name" value="' + esc(wiz.name) + '"></div>' +
-        '<div class="field"><label>Email</label><input id="wiz-email" type="email" autocomplete="email" value="' + esc(wiz.email) + '"></div>' +
-        '<div class="field"><label>' + esc(t("Phone / WhatsApp","Teléfono / WhatsApp")) + '</label><input id="wiz-phone" autocomplete="tel" value="' + esc(wiz.phone) + '"></div>';
-  } else {
-    h = '<div class="field"><label>' + esc(t("Your celebration summary","Resumen de tu celebración")) + '</label>' +
-      '<div class="summary">' + esc(wizSummary()) + '</div></div>' +
-      '<p class="note">' + esc(t("This sends an inquiry, not a final quote. The studio reviews your details and replies with a personal proposal.",
-        "Esto envía una solicitud, no una cotización final. El estudio revisa tus datos y responde con una propuesta personalizada.")) + '</p>' +
-      '<p style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.2rem">' +
-      '<a class="btn solid" target="_blank" rel="noopener" href="' + waLink(wizSummary()) + '">' + esc(t("Send via WhatsApp","Enviar por WhatsApp")) + '</a>' +
-      '<button class="btn" id="wiz-copy">' + esc(t("Copy Summary","Copiar resumen")) + '</button></p>' +
-      (WHATSAPP_NUMBER ? '' : '<p class="note">' + esc(t("WhatsApp will open so you can choose the studio contact.","WhatsApp se abrirá para que elijas el contacto del estudio.")) + '</p>');
-  }
-  body.innerHTML = h;
-  document.getElementById("wiz-back").style.visibility = wiz.step === 0 ? "hidden" : "visible";
-  document.getElementById("wiz-next").textContent = wiz.step === WIZ_STEPS - 1 ? t("Start Over","Empezar de nuevo") : t("Continue","Continuar");
-  var copyBtn = document.getElementById("wiz-copy");
-  if (copyBtn) copyBtn.addEventListener("click", function () {
-    var done = function () { copyBtn.textContent = t("Copied ✓","Copiado ✓"); };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(wizSummary()).then(done, done);
-    else done();
+function renderSelection(){
+  var s=selectionText();
+  $('#selText').textContent=s||t().selEmpty;
+}
+
+function renderPortfolio(){
+  $('#portFilters').innerHTML=PORT_CATS.map(function(c){return '<button data-pf="'+c[0]+'" class="'+(portFilter===c[0]?'on':'')+'">'+esc(c[1][lang])+'</button>'}).join('');
+  $$('[data-pf]').forEach(function(b){b.addEventListener('click',function(){portFilter=b.getAttribute('data-pf');renderPortfolio()})});
+  $('#masonry').innerHTML=PROJECTS.map(function(p,i){
+    if(portFilter==='fav'&&favs.indexOf(i)<0)return '';
+    if(portFilter!=='all'&&portFilter!=='fav'&&p.cat!==portFilter)return '';
+    var h=[420,560,480,620,440,520,580,460][i];
+    return '<article class="pcard" data-proj="'+i+'"><img src="assets/'+p.img+'.jpg" alt="'+esc(p[lang])+'" loading="lazy" style="height:'+h+'px;object-fit:cover"><span class="insp">'+esc(t().insp)+'</span><button class="fav'+(favs.indexOf(i)>=0?' on':'')+'" data-fav="'+i+'" aria-label="Favorite">♥</button><div class="pc-txt"><div class="pc-cat">'+esc(p.cat)+'</div><h3>'+esc(p[lang])+'</h3></div></article>';
+  }).join('')||'<p class="lead">♥</p>';
+  $$('[data-fav]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var i=+b.getAttribute('data-fav');
+    var k=favs.indexOf(i);if(k>=0){favs.splice(k,1);toast(t().favRemoved)}else{favs.push(i);toast(t().favAdded)}
+    localStorage.setItem('may-favs',JSON.stringify(favs));renderPortfolio();})});
+  $$('[data-proj]').forEach(function(el){el.addEventListener('click',function(){openProject(+el.getAttribute('data-proj'))})});
+}
+
+/* Modal + lightbox */
+var lbList=[],lbIdx=0;
+function openModal(html){$('#modalContent').innerHTML=html;$('#modal').classList.add('open');document.body.style.overflow='hidden'}
+function closeModal(){$('#modal').classList.remove('open');document.body.style.overflow=''}
+function galleryHtml(imgs){return '<div class="mgallery">'+imgs.map(function(im,i){return '<img src="assets/'+im+'.jpg" alt="" data-lb="'+i+'">'}).join('')+'</div>'}
+function bindGallery(imgs,cap){$$('[data-lb]').forEach(function(el){el.addEventListener('click',function(){openLightbox(imgs,+el.getAttribute('data-lb'),cap)})})}
+function openCelebration(i){
+  var c=CELEBRATIONS[i];
+  var gal=[c.img,'tablescape','flowers'];
+  openModal('<div class="mimg"><img src="assets/'+c.img+'.jpg" alt=""><span class="insp">'+esc(t().insp)+'</span></div><div class="mbody"><div class="eyebrow">'+esc(t().celEyebrow)+'</div><h3>'+esc(c[lang])+'</h3><p>'+esc(lang==='en'?c.den:c.des)+'</p>'+galleryHtml(gal)+'<a class="btn btn-gold" href="#designer" onclick="closeModal()">'+esc(t().plan)+'</a></div>');
+  bindGallery(gal,c[lang]);
+}
+function openProject(i){
+  var p=PROJECTS[i];var gal=[p.img,'bouquet','tablescape'];
+  openModal('<div class="mimg"><img src="assets/'+p.img+'.jpg" alt=""><span class="insp">'+esc(t().insp)+'</span></div><div class="mbody"><div class="eyebrow">'+esc(p.cat)+'</div><h3>'+esc(p[lang])+'</h3><p><b>'+esc(t().story)+'.</b> '+esc(lang==='en'?p.sen:p.ses)+'</p><p style="margin-top:14px"><b>'+esc(t().concept)+'.</b> '+esc(p[lang])+' — Miami, Florida.</p><div class="eyebrow" style="margin-top:28px">'+esc(t().palette)+'</div><div class="palette">'+p.palette.map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</div><p><b>'+esc(t().servicesDone)+'.</b> '+esc(p.svc[lang])+'</p>'+galleryHtml(gal)+'<a class="btn btn-gold" href="#designer" onclick="closeModal()">'+esc(t().similar)+'</a></div>');
+  bindGallery(gal,p[lang]);
+}
+function openJournal(i){
+  var j=JOURNAL[i];
+  openModal('<div class="mimg"><img src="assets/'+j.img+'.jpg" alt=""><span class="insp">'+esc(t().insp)+'</span></div><div class="mbody"><div class="eyebrow">'+esc(j.cat[lang])+'</div><h3>'+esc(j[lang])+'</h3><p>'+esc(lang==='en'?j.pen:j.pes)+'</p><p style="margin-top:16px">'+esc(lang==='en'?'Every May celebration begins with a conversation. Bring us your date, your people and your wildest reference photo — we will design the rest.':'Cada celebración May comienza con una conversación. Tráenos tu fecha, tu gente y tu foto de referencia más soñada: nosotros diseñamos el resto.')+'</p><p style="margin-top:28px"><a class="btn btn-gold" href="#designer" onclick="closeModal()">'+esc(t().plan)+'</a></p></div>');
+}
+function openLightbox(imgs,idx,cap){lbList=imgs;lbIdx=idx;$('#lbCap').textContent=cap||'';showLb();$('#lightbox').classList.add('open')}
+function showLb(){$('#lbImg').src='assets/'+lbList[lbIdx]+'.jpg'}
+function lbStep(d){lbIdx=(lbIdx+d+lbList.length)%lbList.length;showLb()}
+$('#modalClose').addEventListener('click',closeModal);
+$('#modalBg').addEventListener('click',closeModal);
+$('#lbClose').addEventListener('click',function(){$('#lightbox').classList.remove('open')});
+$('#lbPrev').addEventListener('click',function(){lbStep(-1)});
+$('#lbNext').addEventListener('click',function(){lbStep(1)});
+document.addEventListener('keydown',function(e){
+  if($('#lightbox').classList.contains('open')){if(e.key==='ArrowRight')lbStep(1);if(e.key==='ArrowLeft')lbStep(-1);if(e.key==='Escape')$('#lightbox').classList.remove('open')}
+  else if(e.key==='Escape')closeModal();
+});
+var touchX=null;
+$('#lightbox').addEventListener('touchstart',function(e){touchX=e.touches[0].clientX},{passive:true});
+$('#lightbox').addEventListener('touchend',function(e){if(touchX===null)return;var dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>40)lbStep(dx<0?1:-1);touchX=null},{passive:true});
+
+/* Designer — 10 steps */
+var STYLES=['Classic Luxury','Modern Elegance','Romantic Garden','Tropical Miami','Boho Chic','Mediterranean','Glamour','Minimalist','Vintage','Personalized Theme'];
+var PALETTES=[['Navy & Gold',['#07182C','#D4AF70','#FAF7F2']],['Blush & Ivory',['#D9B9B0','#FAF7F2','#E9DFD3']],['Sage Garden',['#A5AE99','#FAF7F2','#D9B9B0']],['Tropical Miami',['#E8836B','#2E7D6B','#FAF7F2']],['Black Tie',['#202020','#D4AF70','#FFFFFF']],['Pastel Dream',['#C9B8D9','#D9B9B0','#A5C8D9']]];
+var SERVICE_OPTS={en:['Full design & production','Floral design','Decoration','Furniture & rentals','Catering','Staffing','Coordination'],es:['Diseño y producción total','Diseño floral','Decoración','Mobiliario y alquileres','Catering','Personal','Coordinación']};
+var BUDGETS=['< $5,000','$5,000 – $10,000','$10,000 – $25,000','$25,000 – $50,000','$50,000+'];
+var GUESTS=['< 50','50 – 100','100 – 200','200 – 350','350+'];
+var design={step:0,type:'',date:'',city:'',venue:'',guests:'',style:'',palette:'',services:[],budget:'',inspo:'',name:'',phone:'',email:''};
+function stepTitle(){
+  var en=['What are we celebrating?','When is the date?','Where in Miami?','How many guests?','Choose a style','Choose a palette','Which services?','Approximate budget (USD)','Your inspiration','Almost there — your details'];
+  var es=['¿Qué celebramos?','¿Cuándo es la fecha?','¿Dónde en Miami?','¿Cuántos invitados?','Elige un estilo','Elige una paleta','¿Qué servicios?','Presupuesto aproximado (USD)','Tu inspiración','Ya casi — tus datos'];
+  return (lang==='en'?en:es)[design.step];
+}
+function optBtns(list,current,attr){
+  return '<div class="opts">'+list.map(function(o){return '<button data-'+attr+'="'+esc(o)+'" class="'+(current===o?'sel':'')+'">'+esc(o)+'</button>'}).join('')+'</div>';
+}
+function renderDesigner(){
+  var s=design.step,body='';
+  if(s===0)body=optBtns(CELEBRATIONS.map(function(c){return c[lang]}),design.type,'dtype');
+  else if(s===1)body='<div class="field"><label>'+esc(t().fDate)+'</label><input type="date" id="dDate" value="'+esc(design.date)+'"></div>';
+  else if(s===2)body='<div class="frow"><div class="field"><label>'+esc(lang==='en'?'City':'Ciudad')+'</label><input id="dCity" placeholder="Miami" value="'+esc(design.city)+'"></div><div class="field"><label>'+esc(lang==='en'?'Venue (if known)':'Lugar (si lo sabes)')+'</label><input id="dVenue" value="'+esc(design.venue)+'"></div></div>';
+  else if(s===3)body=optBtns(GUESTS,design.guests,'dguests');
+  else if(s===4)body=optBtns(STYLES,design.style,'dstyle');
+  else if(s===5)body='<div class="swatches">'+PALETTES.map(function(p){return '<button data-dpal="'+esc(p[0])+'" class="'+(design.palette===p[0]?'sel':'')+'"><span class="dots">'+p[1].map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</span>'+esc(p[0])+'</button>'}).join('')+'</div>';
+  else if(s===6)body='<div class="opts">'+SERVICE_OPTS[lang].map(function(o){return '<button data-dsvc="'+esc(o)+'" class="'+(design.services.indexOf(o)>=0?'sel':'')+'">'+esc(o)+'</button>'}).join('')+'</div>';
+  else if(s===7)body=optBtns(BUDGETS,design.budget,'dbudget');
+  else if(s===8)body='<div class="field"><label>'+esc(lang==='en'?'Describe your inspiration (links welcome)':'Describe tu inspiración (enlaces bienvenidos)')+'</label><textarea id="dInspo" rows="4" placeholder="Pinterest, Instagram…">'+esc(design.inspo)+'</textarea></div>'+(favs.length?'<p style="color:#cfd6df;font-weight:300">♥ '+favs.length+' '+esc(lang==='en'?'favorite(s) will be attached':'favorito(s) se adjuntarán')+'</p>':'');
+  else if(s===9)body='<div class="frow"><div class="field"><label>'+esc(t().fName)+' *</label><input id="dName" value="'+esc(design.name)+'" autocomplete="name"></div><div class="field"><label>'+esc(t().fPhone)+'</label><input id="dPhone" value="'+esc(design.phone)+'" autocomplete="tel"></div></div><div class="field"><label>Email</label><input id="dEmail" type="email" value="'+esc(design.email)+'" autocomplete="email"></div>';
+  else body=summaryHtml();
+  var nav='<div class="design-nav">'+(s>0?'<button class="btn btn-line" id="dBack">'+esc(t().back)+'</button>':'<span></span>');
+  if(s<9)nav+='<button class="btn btn-gold" id="dNext">'+esc(t().next)+'</button>';
+  else if(s===9)nav+='<button class="btn btn-gold" id="dNext">'+esc(lang==='en'?'See my summary →':'Ver mi resumen →')+'</button>';
+  else nav+='<span style="display:flex;gap:14px;flex-wrap:wrap"><button class="btn btn-line" id="dCopy">'+esc(t().copySummary)+'</button><button class="btn btn-gold" id="dSend">'+esc(t().sendWa)+'</button></span>';
+  nav+='</div>';
+  $('#designBox').innerHTML='<div class="progress"><i style="width:'+((Math.min(s,9)+1)*10)+'%"></i></div><div class="step-meta">'+esc(t().step)+' '+Math.min(s+1,10)+' '+esc(t().of)+' 10</div><h3>'+esc(s>9?(lang==='en'?'Your celebration, <em style="color:var(--gold)">summarized.</em>':'Tu celebración, <em style="color:var(--gold)">resumida.</em>'):stepTitle())+'</h3>'+body+nav;
+  bindDesigner();
+}
+function collectStep(){
+  var s=design.step;
+  if(s===1&&$('#dDate'))design.date=$('#dDate').value;
+  if(s===2){if($('#dCity'))design.city=$('#dCity').value;if($('#dVenue'))design.venue=$('#dVenue').value}
+  if(s===8&&$('#dInspo'))design.inspo=$('#dInspo').value;
+  if(s===9){if($('#dName'))design.name=$('#dName').value.trim();if($('#dPhone'))design.phone=$('#dPhone').value;if($('#dEmail'))design.email=$('#dEmail').value}
+}
+function summaryPairs(){
+  var L=lang==='en';
+  var pairs=[[L?'Event':'Evento',design.type],[L?'Date':'Fecha',design.date],[L?'City / Venue':'Ciudad / Lugar',[design.city,design.venue].filter(Boolean).join(' · ')],
+  [L?'Guests':'Invitados',design.guests],[L?'Style':'Estilo',design.style],[L?'Palette':'Paleta',design.palette],
+  [L?'Services':'Servicios',design.services.join(', ')],[L?'Budget':'Presupuesto',design.budget],
+  [L?'Rentals':'Alquileres',selectionText()],[L?'Favorites':'Favoritos',favs.map(function(i){return PROJECTS[i][lang]}).join(', ')],
+  [L?'Inspiration':'Inspiración',design.inspo],[L?'Name':'Nombre',design.name],[L?'Phone':'Teléfono',design.phone],['Email',design.email]];
+  return pairs.filter(function(p){return p[1]});
+}
+function summaryHtml(){
+  return '<div class="summary"><dl>'+summaryPairs().map(function(p){return '<div><dt>'+esc(p[0])+'</dt><dd>'+esc(p[1])+'</dd></div>'}).join('')+'</dl></div><p style="color:#cfd6df;font-weight:300">'+esc(lang==='en'?'This is a request, not a final quote. The May studio reviews it and replies with a personalized proposal.':'Esto es una solicitud, no una cotización final. El estudio May la revisa y responde con una propuesta personalizada.')+'</p>';
+}
+function summaryText(){
+  return t().waHello+'\n\n'+summaryPairs().map(function(p){return p[0]+': '+p[1]}).join('\n');
+}
+function bindDesigner(){
+  $$('[data-dtype]').forEach(function(b){b.addEventListener('click',function(){design.type=b.getAttribute('data-dtype');renderDesigner()})});
+  $$('[data-dguests]').forEach(function(b){b.addEventListener('click',function(){design.guests=b.getAttribute('data-dguests');renderDesigner()})});
+  $$('[data-dstyle]').forEach(function(b){b.addEventListener('click',function(){design.style=b.getAttribute('data-dstyle');renderDesigner()})});
+  $$('[data-dpal]').forEach(function(b){b.addEventListener('click',function(){design.palette=b.getAttribute('data-dpal');renderDesigner()})});
+  $$('[data-dbudget]').forEach(function(b){b.addEventListener('click',function(){design.budget=b.getAttribute('data-dbudget');renderDesigner()})});
+  $$('[data-dsvc]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-dsvc');var k=design.services.indexOf(v);if(k>=0)design.services.splice(k,1);else design.services.push(v);renderDesigner()})});
+  var back=$('#dBack'),next=$('#dNext');
+  if(back)back.addEventListener('click',function(){collectStep();design.step--;renderDesigner()});
+  if(next)next.addEventListener('click',function(){collectStep();if(design.step===9&&!design.name){toast(t().needContact);return}design.step++;renderDesigner()});
+  var copy=$('#dCopy'),send=$('#dSend');
+  if(copy)copy.addEventListener('click',function(){
+    var txt=summaryText();
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){toast(t().copied)});
+    else toast(txt.slice(0,80)+'…');
   });
-}
-function wizCollect() {
-  var g = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : null; };
-  if (g("wiz-date") !== null) wiz.date = g("wiz-date");
-  if (g("wiz-city") !== null) wiz.city = g("wiz-city");
-  if (g("wiz-guests") !== null) wiz.guests = g("wiz-guests");
-  if (g("wiz-budget") !== null) wiz.budget = g("wiz-budget");
-  if (g("wiz-notes") !== null) wiz.notes = g("wiz-notes");
-  if (g("wiz-name") !== null) wiz.name = g("wiz-name");
-  if (g("wiz-email") !== null) wiz.email = g("wiz-email");
-  if (g("wiz-phone") !== null) wiz.phone = g("wiz-phone");
-}
-document.getElementById("wiz-next").addEventListener("click", function () {
-  wizCollect();
-  if (wiz.step === WIZ_STEPS - 1) { wiz = { step: 0, type: "", date: "", city: "", guests: "", style: "", palette: "", services: {}, budget: "", notes: "", name: "", email: "", phone: "" }; }
-  else wiz.step++;
-  renderWizard();
-});
-document.getElementById("wiz-back").addEventListener("click", function () {
-  wizCollect(); if (wiz.step > 0) wiz.step--; renderWizard();
-});
-
-/* ---------- Global clicks ---------- */
-document.addEventListener("click", function (e) {
-  var el;
-  if ((el = e.target.closest("[data-celebration]"))) celebrationModal(+el.getAttribute("data-celebration"));
-  else if ((el = e.target.closest("[data-portfolio]"))) portfolioModal(+el.getAttribute("data-portfolio"));
-  else if ((el = e.target.closest("[data-journal]"))) journalModal(+el.getAttribute("data-journal"));
-  else if ((el = e.target.closest("[data-fav]"))) {
-    var i = el.getAttribute("data-fav");
-    favorites[i] = !favorites[i];
-    localStorage.setItem("may-favorites", JSON.stringify(favorites));
-    renderPortfolio();
-    if (document.getElementById("modal").classList.contains("open")) portfolioModal(+i);
-  }
-  else if ((el = e.target.closest("[data-filter]"))) { portfolioFilter = el.getAttribute("data-filter"); renderPortfolio(); }
-  else if ((el = e.target.closest("[data-qty]"))) {
-    var ri = +el.getAttribute("data-i");
-    selection[ri] = Math.max(0, (selection[ri] || 0) + (+el.getAttribute("data-qty")));
-    renderRentals();
-  }
-  else if ((el = e.target.closest("[data-add]"))) {
-    var ai = +el.getAttribute("data-add");
-    selection[ai] = selection[ai] > 0 ? 0 : 1;
-    renderRentals();
-  }
-  else if ((el = e.target.closest("[data-wiz-type]"))) { wiz.type = el.getAttribute("data-wiz-type"); renderWizard(); }
-  else if ((el = e.target.closest("[data-wiz-style]"))) { wiz.style = el.getAttribute("data-wiz-style"); renderWizard(); }
-  else if ((el = e.target.closest("[data-wiz-palette]"))) { wiz.palette = el.getAttribute("data-wiz-palette"); renderWizard(); }
-  else if ((el = e.target.closest("[data-wiz-service]"))) {
-    var v = el.getAttribute("data-wiz-service");
-    wiz.services[v] = !wiz.services[v]; renderWizard();
-  }
-});
-document.getElementById("selection-clear").addEventListener("click", function () { selection = {}; renderRentals(); });
-document.getElementById("ba-range").addEventListener("input", function () {
-  document.getElementById("ba").style.setProperty("--pos", this.value + "%");
-});
-document.getElementById("burger").addEventListener("click", function () {
-  var m = document.getElementById("menu");
-  var open = m.classList.toggle("open");
-  this.setAttribute("aria-expanded", open);
-});
-document.querySelectorAll("#menu a").forEach(function (a) {
-  a.addEventListener("click", function () { document.getElementById("menu").classList.remove("open"); });
-});
-document.getElementById("wa-float").addEventListener("click", function () {
-  var msg = t("Hello May Event Design! I would love to receive more information about planning my upcoming event.",
-              "¡Hola, May Event Design! Me encantaría recibir información para organizar mi próximo evento.");
-  window.open(waLink(msg), "_blank", "noopener");
-});
-
-/* ---------- Language ---------- */
-function applyLang() {
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-en]").forEach(function (el) {
-    el.innerHTML = lang === "es" ? el.getAttribute("data-es") : el.getAttribute("data-en");
-  });
-  document.getElementById("lang-en").classList.toggle("on", lang === "en");
-  document.getElementById("lang-es").classList.toggle("on", lang === "es");
-  document.title = t("May Event Design — Luxury Weddings & Events in Miami",
-                     "May Event Design — Bodas y eventos de lujo en Miami");
-  renderCelebrations(); renderWeddings(); renderFlowers(); renderRentals();
-  renderCatering(); renderTeam(); renderPortfolio(); renderJournal(); renderBA(); renderWizard();
-}
-function setLang(l) { lang = l; localStorage.setItem("may-lang", l); applyLang(); }
-document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
-document.getElementById("lang-es").addEventListener("click", function () { setLang("es"); });
-
-/* ---------- Reveal on scroll ---------- */
-if ("IntersectionObserver" in window) {
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
-} else {
-  document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+  if(send)send.addEventListener('click',function(){window.open(waLink(summaryText()),'_blank')});
 }
 
-document.getElementById("year").textContent = new Date().getFullYear();
-applyLang();
+/* Quick form */
+$('#quickForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=new FormData(e.target);
+  if(!String(f.get('name')||'').trim()){toast(t().needContact);return}
+  var lines=[t().waHello,'',t().fName+': '+f.get('name')];
+  if(f.get('phone'))lines.push(t().fPhone+': '+f.get('phone'));
+  lines.push(t().fType+': '+f.get('type'));
+  if(f.get('date'))lines.push(t().fDate+': '+f.get('date'));
+  if(f.get('msg'))lines.push(f.get('msg'));
+  var sel=selectionText();if(sel)lines.push((lang==='en'?'Rentals':'Alquileres')+': '+sel);
+  window.open(waLink(lines.join('\n')),'_blank');
+});
+
+/* Language + menu + reveal */
+function setLang(l){lang=l;localStorage.setItem('may-lang',l);renderAll()}
+$('#langEn').addEventListener('click',function(){setLang('en')});
+$('#langEs').addEventListener('click',function(){setLang('es')});
+$('#burger').addEventListener('click',function(){$('#mainNav').classList.toggle('open')});
+$('#mainNav').addEventListener('click',function(){$('#mainNav').classList.remove('open')});
+function observeReveals(){
+  if(!('IntersectionObserver' in window)){$$('.reveal').forEach(function(el){el.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+  $$('.reveal:not(.in)').forEach(function(el){io.observe(el)});
+}
+function renderAll(){renderStatic();renderMosaic();renderRentals();renderPortfolio();renderDesigner();observeReveals()}
+renderAll();
 </script>
 </body>
 </html>
